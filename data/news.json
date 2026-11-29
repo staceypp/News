@@ -7356,5 +7356,215 @@
     "sourceSheet": "Notion·国内",
     "collectedAt": "2026-08-26T22:13:23+08:00",
     "notionPageId": "e2b151471fc445419c56ff598c2a91c9"
+  },
+  {
+    "date": "2026-11-13",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "新型储能",
+      "十五五",
+      "容量电价"
+    ],
+    "company": "国家发展改革委、国家能源局",
+    "title": "国家能源局印发“十五五”新型储能实施方案",
+    "summary": "国家发展改革委、国家能源局11月13日联合印发《“十五五”新型储能实施方案》，提出到2030年全国新型储能装机规模达到3亿千瓦，平均储能时长3小时左右，“十五五”将从规模化发展阶段步入市场化发展阶段。方案明确新能源基地配置储能约5000万至6000万千瓦，具备顶峰保供作用的电网侧独立储能约1.4亿千瓦，并提出健全容量价值体现机制、推动建立电网侧独立新型储能容量电价机制等举措。",
+    "sourceName": "科技日报",
+    "sourceUrl": "https://www.stdaily.com/web/gdxw/2026-11/13/content_612935.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|国家发改委-国家能源局|十五五新型储能实施方案|3亿千瓦-2030年|政策",
+    "id": "daily|2026-11-13|中国|十五五新型储能实施方案",
+    "collectedAt": "2026-11-29T00:38:58Z"
+  },
+  {
+    "date": "2026-11-04",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "储能",
+      "集中式"
+    ],
+    "tags": [
+      "四川",
+      "新型储能",
+      "源网荷储"
+    ],
+    "company": "四川省发展改革委、四川省能源局",
+    "title": "四川发布新型储能三年行动方案目标超13GW",
+    "summary": "四川省发展改革委、省能源局联合印发《四川省新型储能项目建设三年行动方案（2026—2028年）》（川发改能源〔2026〕478号），提出2026至2028年全省新增新型储能规模超1300万千瓦/2600万千瓦时，其中电源侧500万千瓦/1000万千瓦时、电网侧600万千瓦/1200万千瓦时、多场景应用200万千瓦/400万千瓦时以上。方案鼓励新型储能项目以源网荷储一体化、虚拟电厂、智能微电网等新业态融入新型电力系统。",
+    "sourceName": "同花顺财经",
+    "sourceUrl": "https://stock.10jqka.com.cn/20261104/c681461656.shtml",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|四川省发改委-能源局|新型储能三年行动方案|1300万千瓦2600万千瓦时|政策",
+    "id": "daily|2026-11-04|中国|四川储能三年行动方案",
+    "collectedAt": "2026-11-29T00:38:58Z"
+  },
+  {
+    "date": "2026-11-13",
+    "country": "中国",
+    "geo": "全球",
+    "category": "同行动态",
+    "eventType": "行业倡议",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "COP31",
+      "储能联盟",
+      "出海"
+    ],
+    "company": "中国储能联盟(CNESA)、中国可再生能源工程研究院(CREEI)、南方电网储能",
+    "title": "中国牵头全球储能联盟在COP31启动",
+    "summary": "11月13日，中国储能联盟(CNESA)、中国可再生能源工程研究院(CREEI)与南方电网储能股份有限公司在土耳其安塔利亚COP31中国馆边会上联合发起“全球储能联盟”(GESA)倡议，宁德时代、比亚迪储能、阳光电源、天合储能、亿纬锂能、海辰储能、远景等中国头部企业及ACWA Power等国际机构参与。倡议聚焦全球对话、数据库与标准、前沿技术部署、市场机制创新、供应链协同等六方面，尚未公布具体投资规模或项目目标。",
+    "sourceName": "Energy-Storage.news",
+    "sourceUrl": "https://www.energy-storage.news/global-energy-storage-alliance-launches-at-cop31-aims-to-address-persistent-energy-transition-challenges/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|CNESA-CREEI-南方电网储能|全球储能联盟GESA|COP31安塔利亚|行业倡议",
+    "id": "daily|2026-11-13|中国|全球储能联盟GESA启动",
+    "collectedAt": "2026-11-29T00:38:58Z"
+  },
+  {
+    "date": "2026-11-17",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "签约",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "天合光能",
+      "出海",
+      "液冷储能"
+    ],
+    "company": "天合储能（天合光能子公司）",
+    "title": "天合储能签约2.66GWh海外储能销售合同",
+    "summary": "天合光能控股子公司天合储能近日公告，与北美、欧洲、拉美三大区域客户签订合计2.66GWh的储能产品销售合同，其中北美区域合同规模达1.08GWh。公司表示不含已签框架协议，目前在手海外储能订单规模已超15GWh，海外市场因电价较高、市场机制成熟被视为储能行业“利润高地”。",
+    "sourceName": "东方财富网",
+    "sourceUrl": "https://finance.eastmoney.com/a/202511173566336443.html",
+    "sourceType": "company",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|天合储能|2.66GWh海外储能合同|北美1.08GWh|签约",
+    "id": "daily|2026-11-17|中国|天合储能海外储能订单",
+    "collectedAt": "2026-11-29T00:38:58Z"
+  },
+  {
+    "date": "2026-11-18",
+    "country": "美国、澳大利亚",
+    "geo": "全球",
+    "category": "同行动态",
+    "eventType": "供货协议",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "Canadian Solar",
+      "X-ELIO",
+      "SolBank"
+    ],
+    "company": "Canadian Solar e-STORAGE、X-ELIO",
+    "title": "Canadian Solar获X-ELIO590MW储能订单",
+    "summary": "Canadian Solar旗下储能品牌e-STORAGE宣布与Brookfield旗下开发商X-ELIO签署供货协议，为美国德州四个项目和澳大利亚新南威尔士州一个项目提供合计590MW/1.43GWh（直流侧）的SolBank 3.0储能系统，配套22年长期服务协议(LTSA)。其中德州最大项目规模为200MW/482MWh，将采用e-STORAGE自研EQ-S能量管理系统，相关项目预计2027至2028年投入商业运营。",
+    "sourceName": "Blackridge Research",
+    "sourceUrl": "https://www.blackridgeresearch.com/news-releases/x-elio-and-e-storage-sign-supply-deals-for-590-mw-1-43-gwh-of-battery-projects-in-the-us-and-australia",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "美国-澳大利亚|CanadianSolar-XELIO|590MW-1.43GWh储能供货|SolBank3.0|供货协议",
+    "id": "daily|2026-11-18|美国澳大利亚|CanadianSolar储能供货",
+    "collectedAt": "2026-11-29T00:38:58Z"
+  },
+  {
+    "date": "2026-11-13",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "同行动态",
+    "eventType": "开发协议",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "AIDC"
+    ],
+    "tags": [
+      "AirTrunk",
+      "European Energy",
+      "数据中心"
+    ],
+    "company": "AirTrunk、European Energy Australia",
+    "title": "AirTrunk与European Energy推进1GW澳洲新能源",
+    "summary": "数据中心运营商AirTrunk与European Energy Australia签署独家协议，在新南威尔士州Hunter-Central Coast可再生能源区推进260MW光伏、800MWh以上储能及最多350MW风电项目，合计规模超1GW，以满足其拟建37亿澳元Kurri Kurri数据中心的用电需求。双方尚未签署长期购电协议，光伏与储能预计2030年投运，风电预计2032年投运。",
+    "sourceName": "Energy-Storage.news",
+    "sourceUrl": "https://www.energy-storage.news/airtrunk-secures-exclusivity-on-800mwh-battery-storage-as-part-of-1gw-hunter-renewables-deal-in-australia/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "澳大利亚|AirTrunk-EuropeanEnergy|1GW Hunter新能源项目|260MW光伏800MWh储能|开发协议",
+    "id": "daily|2026-11-13|澳大利亚|AirTrunk1GW新能源",
+    "collectedAt": "2026-11-29T00:38:58Z"
+  },
+  {
+    "date": "2026-11-13",
+    "country": "美国",
+    "geo": "美洲",
+    "category": "同行动态",
+    "eventType": "收购",
+    "businessTags": [
+      "分布式",
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "Altus Power",
+      "Arevon",
+      "社区光伏"
+    ],
+    "company": "Altus Power",
+    "title": "Altus Power收购Arevon92个光储项目",
+    "summary": "美国分布式光伏运营商Altus Power宣布从Arevon手中收购覆盖13个州的92个运营中项目，新增近200MW光伏及约10MWh储能容量，使其运营中光储组合规模扩大至33个州合计约1.7GW。交易部分通过与Blackstone Credit & Insurance现有信贷额度融资，Marathon Capital担任Arevon独家财务顾问，新增项目集中在纽约、新泽西、马萨诸塞和加州。",
+    "sourceName": "Mercom India",
+    "sourceUrl": "https://mercomindia.com/altus-power-acquires-nearly-200-mw-solar-portfolio-arevon",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "美国|AltusPower-Arevon|92个光伏储能项目收购|200MW光伏10MWh储能|收购",
+    "id": "daily|2026-11-13|美国|AltusPower收购Arevon",
+    "collectedAt": "2026-11-29T00:38:58Z"
+  },
+  {
+    "date": "2026-11-17",
+    "country": "美国",
+    "geo": "美洲",
+    "category": "同行动态",
+    "eventType": "购电协议",
+    "businessTags": [
+      "集中式",
+      "交易",
+      "AIDC"
+    ],
+    "tags": [
+      "Sabey Data Centers",
+      "Copenhagen Infrastructure Partners",
+      "虚拟PPA"
+    ],
+    "company": "Sabey Data Centers、Copenhagen Infrastructure Partners",
+    "title": "Sabey数据中心签43.5MW德州光伏虚拟PPA",
+    "summary": "数据中心运营商Sabey Data Centers与Copenhagen Infrastructure Partners旗下位于德州佩科斯县的Greasewood光伏电站签署10年期虚拟购电协议(VPPA)，覆盖约43.5MW容量，预计每年可带来约130GWh的可再生能源电量。该协议不涉及电力物理直供，旨在支持Sabey到2029年实现范围1和范围2温室气体净零排放的目标。",
+    "sourceName": "Blackridge Research",
+    "sourceUrl": "https://www.blackridgeresearch.com/news-releases/sabey-data-centers-signs-43-5-mw-solar-ppa-with-copenhagen-infrastructure-partners-in-texas-us",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "美国|Sabey-CIP|43.5MW德州光伏VPPA|130GWh年发电量|购电协议",
+    "id": "daily|2026-11-17|美国|Sabey德州光伏VPPA",
+    "collectedAt": "2026-11-29T00:38:58Z"
   }
 ]
