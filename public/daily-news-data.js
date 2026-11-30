@@ -290,6 +290,28 @@ window.DAILY_NEWS_DATA=[
   },
   {
     "date": "2026-11-18",
+    "country": "河北",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "招标",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": "储能 交易 招标 衡水 山西",
+    "company": "衡水市发展改革委/山西储能项目",
+    "title": "储能招标装机背离加剧 衡水山西项目遭取消终止",
+    "summary": "11月18日，河北衡水一个100MW/200MWh独立储能项目因未达到实质性开工标准被拟取消建设计划，同日山西一个1.4GWh储能项目的施工分包采购因“有效供应商不足、明显缺乏竞争”而终止。报道援引国信证券数据称，2026年1—9月国内储能系统及EPC招标规模达451.9GWh，同比增长48%，但同期新增装机仅102.3GWh，同比增长6%，招标与实际装机落差约4.4倍。",
+    "sourceName": "凤凰网财经",
+    "sourceUrl": "https://finance.ifeng.com/c/8yBKi1Vk0ZD",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|衡水山西储能项目|招标装机背离4.4倍|100MW200MWh-1.4GWh|招标",
+    "id": "daily|2026-11-18|中国|储能招标装机背离",
+    "collectedAt": "2026-11-30T00:37:58Z"
+  },
+  {
+    "date": "2026-11-18",
     "country": "中国",
     "geo": "中国",
     "category": "市场信息",
@@ -310,6 +332,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-11-20T22:27:57.612Z",
     "notionPageId": "41dabced5dee815d8406e52468e5d266",
     "fingerprint": "notion|e0833aa1635a2cac9195"
+  },
+  {
+    "date": "2026-11-17",
+    "country": "青海",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "上市",
+    "businessTags": [
+      "交易",
+      "集中式"
+    ],
+    "tags": "交易 集中式 REITs 光热电站 德令哈",
+    "company": "中光新能源",
+    "title": "国内首单光热电站机构间REITs在上交所挂牌",
+    "summary": "11月17日，兴证基实—中光新能源持有型不动产资产支持专项计划在上海证券交易所举行挂牌仪式，发行规模7.5亿元，是国内首单以光热电站为底层资产的机构间REITs。底层资产为青海德令哈两座塔式熔盐储能光热电站，合计装机60兆瓦，原始权益人中光新能源为港股亨鑫科技间接控股子公司。该专项计划已于9月29日完成发行设立、11月3日挂牌转让。",
+    "sourceName": "东方财富网",
+    "sourceUrl": "https://wap.eastmoney.com/a/202611183933695534.html",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|中光新能源|德令哈光热REITs|7.5亿元60兆瓦|上市",
+    "id": "daily|2026-11-17|中国|德令哈光热REITs挂牌",
+    "collectedAt": "2026-11-30T00:37:58Z"
   },
   {
     "date": "2026-11-17",
@@ -696,6 +740,27 @@ window.DAILY_NEWS_DATA=[
     "fingerprint": "notion|e2a7f85cf60c76d76700"
   },
   {
+    "date": "2026-11-07",
+    "country": "河北",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "开发",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": "集中式 海上光伏 秦皇岛 昌黎",
+    "company": "中国华电",
+    "title": "河北昌黎海上光伏集电线路无损穿越滦河口湿地",
+    "summary": "11月7日凌晨，河北省首个海上光伏项目——华电昌黎500兆瓦海上光伏试点项目的集电线路，采用“定向钻穿越+海缆回拖”方案，无损穿越候鸟迁徙驿站滦河口湿地（河北昌黎黄金海岸国家级自然保护区），为后续并网发电奠定基础，为此项目额外投入约1.4亿元。该项目是秦皇岛“风光同场”海上光伏试点的子项目之一，试点整体设计装机容量约180万千瓦。",
+    "sourceName": "河北日报（新浪转载）",
+    "sourceUrl": "https://finance.sina.cn/2026-11-08/detail-inixzhuy7293196.d.html",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|中国华电|昌黎海上光伏滦河口湿地|定向钻穿越1.4亿元|开发",
+    "id": "daily|2026-11-07|中国|昌黎海上光伏集电线路穿越湿地",
+    "collectedAt": "2026-11-30T00:37:58Z"
+  },
+  {
     "date": "2026-11-06",
     "country": "中国",
     "geo": "中国",
@@ -716,6 +781,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-11-09T08:57:12.110Z",
     "notionPageId": "411abced5dee81169471c8481c0917b6",
     "fingerprint": "notion|d91facb7ee36f528fd1d"
+  },
+  {
+    "date": "2026-11-05",
+    "country": "阿尔巴尼亚",
+    "geo": "欧洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "集中式",
+      "储能"
+    ],
+    "tags": "集中式 储能 EBRD 招标 光储一体化",
+    "company": "欧洲复兴开发银行/阿尔巴尼亚基础设施与能源部",
+    "title": "欧洲复兴开发银行支持阿尔巴尼亚筹备300MW光伏储能招标",
+    "summary": "欧洲复兴开发银行（EBRD）于11月5日宣布，将支持阿尔巴尼亚基础设施与能源部筹备一项300MW光伏配套电池储能系统（BESS）招标，相关工作属于该行“可再生能源市场加速器”（REMA）计划。EBRD将评估电网接入能力、招标资格、储能规则及差价合约（CfD）市场准备情况，并协助制定招标文件、项目筛选和融资落地。该招标支持阿尔巴尼亚2024—2027年改革议程中至少600MW可再生能源招标的目标，预计2026年底或2027年初正式启动。",
+    "sourceName": "now.solar",
+    "sourceUrl": "https://now.solar/2026/11/06/ebrd-supports-albanias-300-mw-solar-pv-and-bess-auction-solarbytes/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "阿尔巴尼亚|EBRD|300MW光伏储能招标|REMA|政策",
+    "id": "daily|2026-11-05|阿尔巴尼亚|EBRD光储招标筹备",
+    "collectedAt": "2026-11-30T00:37:58Z"
   },
   {
     "date": "2026-11-05",
@@ -828,6 +915,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-11-05T16:22:09.707Z",
     "notionPageId": "40fabced5dee810d9d4cd3fb1addad3a",
     "fingerprint": "notion|c9358488ac2bb088a36f"
+  },
+  {
+    "date": "2026-11-03",
+    "country": "肯尼亚",
+    "geo": "非洲",
+    "category": "市场信息",
+    "eventType": "签约",
+    "businessTags": [
+      "分布式",
+      "绿电"
+    ],
+    "tags": "分布式 绿电 离网光伏 非洲太阳能带计划 中非合作",
+    "company": "肯尼亚能源与石油部/中国生态环境部",
+    "title": "中肯签署协议 推进非洲太阳能带离网光伏项目落地",
+    "summary": "11月3日，肯尼亚能源与石油部与中国生态环境部签署谅解备忘录，为“非洲太阳能带计划”建立实施框架，计划在肯尼亚塔纳河、基利菲县及马赛马拉大学周边等地部署80套离网光伏发电系统，用于为医疗诊所、社区供水系统和学校供电。该计划由中国在2023年内罗毕首届非洲气候峰会上提出，此次协议标志着项目进入落地实施阶段。",
+    "sourceName": "allAfrica",
+    "sourceUrl": "https://allafrica.com/stories/202611030571.html",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "肯尼亚|中国生态环境部|非洲太阳能带80套离网光伏|签约",
+    "id": "daily|2026-11-03|肯尼亚|非洲太阳能带离网光伏协议",
+    "collectedAt": "2026-11-30T00:37:58Z"
   },
   {
     "date": "2026-11-03",
