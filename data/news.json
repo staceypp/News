@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-11-29",
+    "country": "西藏",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "投运",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": [
+      "集中式",
+      "风电",
+      "西藏"
+    ],
+    "company": "西藏相关企业",
+    "title": "中广核阿里改则县5万千瓦风电项目在西藏全容量并网发电",
+    "summary": "中广核阿里改则县50兆瓦风电项目在西藏阿里地区全容量并网发电，系阿里地区首个风电项目，也是中广核在藏首个风电项目。项目海拔4600-4800米，总投资约2.8亿元，安装10台5兆瓦风机，配套建设10兆瓦/40兆瓦时构网型储能系统，预计年上网电量1.3亿千瓦时，投运后每年可等效减少标煤消耗约4.1万吨、减排二氧化碳约10.6万吨。 解读：该项目地处超高海拔、极寒缺氧、风雪频发地区，中广核攻克低气压绝缘、高原气动载荷等技术难题，为超高海拔风电规模化开发积累了可复制经验，也是中央企业落实\"一基地、两示范\"清洁能源发展格局、保障边疆地区冬春电力供需的具体实践。偏远弱电网地区\"新能源+储能\"的配置，虽增加初始投资，但为提升系统稳定性、保障高海拔弱电网区域消纳提供了范例，也为储能系统集成商打开高原细分市场空间。",
+    "sourceName": "cpnn.com.cn",
+    "sourceUrl": "https://www.cpnn.com.cn/news/xny/202611/t20261129_1930208.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|427abced5dee8104a5b7d865a67ce211",
+    "collectedAt": "2026-11-30T10:54:47.411Z",
+    "notionPageId": "427abced5dee8104a5b7d865a67ce211",
+    "fingerprint": "notion|317429723470711b5a46"
+  },
+  {
+    "date": "2026-11-27",
+    "country": "河北",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "储能",
+      "河北"
+    ],
+    "company": "河北政策机构",
+    "title": "石家庄市2026年独立储能项目优选结果的公示",
+    "summary": "石家庄市2026年独立储能项目优选结果包含11个项目，总规模1.1GW/4.0125GWh。公示时间为2026年11月27日至12月1日。 解读：公示企业包括国电投、国网、广发、海博思创、晶澳等。",
+    "sourceName": "fgw.sjz.gov.cn",
+    "sourceUrl": "https://fgw.sjz.gov.cn/columns/de9a0b92-e9a6-47d9-bf94-8e7aa7e5dbb6/202611/27/f98acd82-edee-492f-87d4-90e800a680fd.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|d08abced5dee83979c128115beb91234",
+    "collectedAt": "2026-11-30T10:54:47.411Z",
+    "notionPageId": "d08abced5dee83979c128115beb91234",
+    "fingerprint": "notion|1ed11f16e01c8151228f"
+  },
+  {
+    "date": "2026-11-26",
+    "country": "安徽",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "储能",
+      "安徽"
+    ],
+    "company": "安徽政策机构",
+    "title": "安徽省工信厅公示2026年省光储产业专项政策拟支持项目",
+    "summary": "安徽省工业和信息化厅按照《支持先进光伏和新型储能产业集群高质量发展若干政策》（皖工信电子〔2024〕2号）规定，公示2026年省光储产业专项政策拟支持项目汇总名单，公示期限为2026年11月26日至11月30日。 解读：该公示延续了安徽省对光伏和新型储能产业集群的省级专项财政扶持，是地方政府持续加码本地光储制造及产业链配套环节的明确信号。公示企业包括阳光、国轩高科、国科、海螺、协鑫、晶澳、捷泰等。",
+    "sourceName": "jx.ah.gov.cn",
+    "sourceUrl": "https://jx.ah.gov.cn/sy/wjgg/150746111.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|425abced5dee81629b1ac0ca22fac03a",
+    "collectedAt": "2026-11-30T10:54:47.411Z",
+    "notionPageId": "425abced5dee81629b1ac0ca22fac03a",
+    "fingerprint": "notion|b5a0eccf3ee607e5ccce"
+  },
+  {
     "date": "2026-11-25",
     "country": "西班牙",
     "geo": "欧洲",
