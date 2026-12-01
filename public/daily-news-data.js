@@ -897,6 +897,27 @@ window.DAILY_NEWS_DATA=[
   },
   {
     "date": "2026-11-03",
+    "country": "肯尼亚",
+    "geo": "非洲",
+    "category": "市场信息",
+    "eventType": "签约",
+    "businessTags": [
+      "分布式"
+    ],
+    "tags": "分布式 离网光伏 中非合作 非洲光伏带",
+    "company": "中国政府、肯尼亚能源与石油部",
+    "title": "中国与肯尼亚签署非洲光伏带项目合作备忘录",
+    "summary": "11月3日，中国与肯尼亚签署非洲光伏带项目合作备忘录，计划在坦纳河、基利菲等偏远地区的学校、诊所、供水设施等公共基础设施配建约80套离网光伏系统。该备忘录由中国驻肯尼亚大使郭海燕与肯尼亚能源部官员签署，联合国儿童基金会肯尼亚代表到场见证。 解读：非洲光伏带项目于2023年首届非洲气候峰会期间提出，肯尼亚是继乍得、圣多美和普林西比之后签署双边合作文件的非洲国家之一，反映中非在离网光伏领域合作持续扩大，也为中国光伏企业拓展非洲农村电气化市场提供新窗口。",
+    "sourceName": "AllAfrica",
+    "sourceUrl": "https://allafrica.com/stories/202611030571.html",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "肯尼亚|中国|非洲光伏带|离网光伏|签约",
+    "id": "daily|2026-11-03|肯尼亚|非洲光伏带MOU",
+    "collectedAt": "2026-12-01T00:39:02.000Z"
+  },
+  {
+    "date": "2026-11-03",
     "country": "德国",
     "geo": "欧洲",
     "category": "市场信息",
@@ -1398,6 +1419,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-10-30T07:57:45.035Z",
     "notionPageId": "408abced5dee819fb033df0d7d31fd60",
     "fingerprint": "notion|1f23881cdb190a74da16"
+  },
+  {
+    "date": "2026-10-24",
+    "country": "越南",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "分布式",
+      "储能"
+    ],
+    "tags": "分布式 储能 屋顶光伏 BESS 自发自用",
+    "company": "越南政府办公厅、越南工贸部",
+    "title": "越南要求各省2026年底前出台屋顶光伏自发自用支持政策",
+    "summary": "越南政府办公厅发布第10790/VPCP-CN号通知，要求各省级人民委员会依据《电力法》第22条，在2026年12月底前出台支持居民自发自用屋顶光伏的配套政策，具体补贴形式和标准由地方自行制定，中央暂无统一补贴。同时要求工贸部会同财政部、司法部等部门在同一期限前出台加快电池储能（BESS）部署的政策指引。截至9月，全国34个省市中仅北宁、莱州两省出台了相关支持政策。 解读：越南中央多次要求地方加快屋顶光伏配套措施落地，但执行进度明显滞后，凸显地方财力和细则制定能力的差异，也为储能及光伏企业在越南市场的本地化布局带来政策不确定性。",
+    "sourceName": "pv magazine",
+    "sourceUrl": "https://www.pv-magazine.com/2026/10/24/vietnam-orders-provinces-to-introduce-rooftop-solar-incentives-by-december-2026/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "越南|屋顶光伏|BESS|政策|12月底",
+    "id": "daily|2026-10-24|越南|屋顶光伏支持政策",
+    "collectedAt": "2026-12-01T00:39:02.000Z"
   },
   {
     "date": "2026-10-23",
