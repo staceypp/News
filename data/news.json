@@ -1,9 +1,62 @@
 [
   {
+    "date": "2026-11-30",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "市场信息",
+    "eventType": "收购",
+    "businessTags": [
+      "集中式",
+      "储能"
+    ],
+    "tags": [
+      "集中式光伏",
+      "风电",
+      "储能",
+      "资产交易"
+    ],
+    "company": "澳大利亚项目主体",
+    "title": "国电投旗下Pacific Hydro启动出售澳大利亚2.3GW风光储项目",
+    "summary": "国电投(SPIC)旗下澳大利亚可再生能源开发商Pacific Hydro宣布经战略优先级审议后已启动对其澳大利亚开发项目包的出售程序，涉及昆士兰州及维多利亚州最多2.3吉瓦风光储及抽水蓄能项目,包括已获地方政府批准的300兆瓦“Haughton”二期光伏项目及200兆瓦/400兆瓦时“Haughton”储能项目、201兆瓦/855兆瓦时“Bendigo”电池项目、处于早期阶段的“Lang Lang”储能及“Mumbannar”风电项目,以及最高300兆瓦/2400兆瓦时(8小时)的“Bunkers Hill”抽水蓄能项目。公司在运资产（包括南澳Portland风电场及维州Challicum Hills、Crowlands、Yaloak South等）不在出售范围内。 解读：Pacific Hydro主动剥离早期开发项目、转向资产运营与后期项目并购，反映在维多利亚州新一届联盟党(Coalition)政府上台、批发电价走低及通胀高企背景下，开发商对早期风险资产的持有意愿明显下降。",
+    "sourceName": "reneweconomy.com.au",
+    "sourceUrl": "https://reneweconomy.com.au/pacific-hydro-puts-2-3-gw-wind-solar-and-battery-pipeline-up-for-sale-in-change-of-investment-priorities",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|429abced5dee810a80d5c401122bc330",
+    "collectedAt": "2026-12-02T06:27:07.799Z",
+    "notionPageId": "429abced5dee810a80d5c401122bc330",
+    "fingerprint": "notion|7d93baba4caa83f141a4"
+  },
+  {
+    "date": "2026-11-30",
+    "country": "黑龙江",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "产品",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "电力交易",
+      "黑龙江"
+    ],
+    "company": "黑龙江项目主体",
+    "title": "黑龙江启动2027年年度电力零售交易",
+    "summary": "黑龙江电力交易中心发布通知，启动2027年年度电力零售交易，签约时间为2026年11月30日至12月15日。参与主体分三类：售电公司及虚拟电厂（含负荷聚合商）、工商业用户、以聚合方式参与的分布式光伏。零售用户可在“售电公司挂牌”或“零售用户邀约”中择一下单，平台提供套餐比选功能。合同执行期自次月1日起，最短一个自然月，最长至2027年12月31日。平台设价格风险监测机制，服务价格超6元/兆瓦时等异常行为将触发预警核实。 解读：黑龙江此次零售交易方案首次明确将“以聚合方式参与交易的分布式光伏”列为独立参与主体类别，为分布式光伏通过聚合商参与零售市场提供了制度通道；同时平台内置的价格风险监测与现场确认机制，表明监管层正加强对零售套餐定价异常行为的实时甄别，有助于规范当地仍处培育期的零售市场秩序，值得在黑龙江布局分布式光伏聚合业务的企业关注申报细则。",
+    "sourceName": "cpnn.com.cn",
+    "sourceUrl": "https://www.cpnn.com.cn/news/dianli2023/202612/t20261201_1930660.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|429abced5dee8190801bc2ebf32fe49e",
+    "collectedAt": "2026-12-02T06:27:07.799Z",
+    "notionPageId": "429abced5dee8190801bc2ebf32fe49e",
+    "fingerprint": "notion|e1c7dbb80334598fe87f"
+  },
+  {
     "date": "2026-11-29",
     "country": "西藏",
     "geo": "中国",
-    "category": "同行动态",
+    "category": "市场信息",
     "eventType": "投运",
     "businessTags": [
       "集中式"
@@ -13,7 +66,7 @@
       "风电",
       "西藏"
     ],
-    "company": "西藏相关企业",
+    "company": "西藏项目主体",
     "title": "中广核阿里改则县5万千瓦风电项目在西藏全容量并网发电",
     "summary": "中广核阿里改则县50兆瓦风电项目在西藏阿里地区全容量并网发电，系阿里地区首个风电项目，也是中广核在藏首个风电项目。项目海拔4600-4800米，总投资约2.8亿元，安装10台5兆瓦风机，配套建设10兆瓦/40兆瓦时构网型储能系统，预计年上网电量1.3亿千瓦时，投运后每年可等效减少标煤消耗约4.1万吨、减排二氧化碳约10.6万吨。 解读：该项目地处超高海拔、极寒缺氧、风雪频发地区，中广核攻克低气压绝缘、高原气动载荷等技术难题，为超高海拔风电规模化开发积累了可复制经验，也是中央企业落实\"一基地、两示范\"清洁能源发展格局、保障边疆地区冬春电力供需的具体实践。偏远弱电网地区\"新能源+储能\"的配置，虽增加初始投资，但为提升系统稳定性、保障高海拔弱电网区域消纳提供了范例，也为储能系统集成商打开高原细分市场空间。",
     "sourceName": "cpnn.com.cn",
@@ -23,14 +76,14 @@
     "id": "notion|427abced5dee8104a5b7d865a67ce211",
     "collectedAt": "2026-11-30T10:54:47.411Z",
     "notionPageId": "427abced5dee8104a5b7d865a67ce211",
-    "fingerprint": "notion|317429723470711b5a46"
+    "fingerprint": "notion|f858c65fe59b01a84d0d"
   },
   {
     "date": "2026-11-27",
     "country": "河北",
     "geo": "中国",
     "category": "市场信息",
-    "eventType": "政策",
+    "eventType": "开发",
     "businessTags": [
       "储能"
     ],
@@ -38,7 +91,7 @@
       "储能",
       "河北"
     ],
-    "company": "河北政策机构",
+    "company": "河北项目主体",
     "title": "石家庄市2026年独立储能项目优选结果的公示",
     "summary": "石家庄市2026年独立储能项目优选结果包含11个项目，总规模1.1GW/4.0125GWh。公示时间为2026年11月27日至12月1日。 解读：公示企业包括国电投、国网、广发、海博思创、晶澳等。",
     "sourceName": "fgw.sjz.gov.cn",
@@ -48,7 +101,7 @@
     "id": "notion|d08abced5dee83979c128115beb91234",
     "collectedAt": "2026-11-30T10:54:47.411Z",
     "notionPageId": "d08abced5dee83979c128115beb91234",
-    "fingerprint": "notion|1ed11f16e01c8151228f"
+    "fingerprint": "notion|7745886c26e70c8de848"
   },
   {
     "date": "2026-11-26",
@@ -438,6 +491,62 @@
     "collectedAt": "2026-11-20T22:27:57.612Z",
     "notionPageId": "41dabced5dee815d8406e52468e5d266",
     "fingerprint": "notion|e0833aa1635a2cac9195"
+  },
+  {
+    "date": "2026-11-18",
+    "country": "越南",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "分布式",
+      "户用光伏"
+    ],
+    "tags": [
+      "分布式光伏",
+      "户用光伏"
+    ],
+    "company": "越南政策机构",
+    "title": "越南电力集团发布1382号决定，规范屋顶光伏并网监控与验收流程",
+    "summary": "越南国家电力集团（EVN）于2026年11月18日发布第1382/QĐ-EVN号决定，取代2025年3月12日发布的第378/QĐ-EVN号决定，规定了自发自用余电上网的屋顶光伏系统接入EVN监控与调度系统的技术要求及验收流程，发布后立即生效。决定要求相关系统将逆变器出力数据以不超过5分钟的间隔上传至EVN监控平台，并具备接收远程限电指令、按调度要求自动调整出力的能力；验收环节包括文件审核、现场检查、通信测试，以及限功率响应与通信中断情形下的性能验证。据 EVN 数据,，截至2026年8月末，越南屋顶光伏累计装机已超过11.45吉瓦，涉及134410个项目；2025年全年新增约586兆瓦，全国光伏总装机已超过19吉瓦。 解读：该决定表明越南正加快将分布式光伏纳入可调度资产体系，为后续虚拟电厂、需求侧响应和电网消纳能力建设打下基础，同时也提高了系统集成与通信设备的合规门槛。后续在越南开展业务的企业，需确保逆变器及监控方案满足EVN新验收标准，相关合规与技术服务成本可能上升，同时具备远程调度能力的智能逆变器有望获得新的市场机会。",
+    "sourceName": "now.solar",
+    "sourceUrl": "https://now.solar/2026/11/22/vietnam-sets-rooftop-solar-monitoring-and-control-acceptance-procedure-pv-magazine-global",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|421abced5dee81d18f77d2f6a1918d63",
+    "collectedAt": "2026-12-02T06:27:07.799Z",
+    "notionPageId": "421abced5dee81d18f77d2f6a1918d63",
+    "fingerprint": "notion|44f787421142f784a40f"
+  },
+  {
+    "date": "2026-11-18",
+    "country": "越南",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "PPA",
+    "businessTags": [
+      "分布式",
+      "储能",
+      "绿电直连",
+      "零碳园区"
+    ],
+    "tags": [
+      "工商业光伏",
+      "储能",
+      "绿电直连",
+      "零碳园区"
+    ],
+    "company": "越南项目主体",
+    "title": "越南乐高工厂启用越南新加坡工业园的光储直供系统，预计覆盖约75%用电需求",
+    "summary": "乐高集团宣布越南胡志明市工厂与越南—新加坡工业园（VSIP）合作建设的电池储能系统正式投入运行。工厂已安装12,400块屋顶光伏组件，并与VSIP签署直接购电协议（DPPA，2025年9月签订）；VSIP的屋顶光伏及配套储能通过专线向工厂供电，储存富余电量后按需释放。乐高预计该组合在运行前五年可覆盖工厂约75%的用电需求，每年减少约2万吨二氧化碳当量排放，并拟通过其他购电协议补足剩余需求。 解读：该案例是通过专线和直购电协议，将园区侧供能与企业侧用电需求链接。对工业园区绿电直供项目而言，稳定明确的的制造业负荷有助于提上项目消纳和收入的可预期性。但实际效果仍取决于负荷与光储出力的匹配度，购电协议的期限、电价和电量安排。",
+    "sourceName": "lego.com",
+    "sourceUrl": "https://www.lego.com/en-sk/aboutus/news/2026/november/lego-manufacturing-vietnam-powers-on-battery-energy-storage-system",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|421abced5dee81ffab65cfce98051215",
+    "collectedAt": "2026-12-02T06:27:07.799Z",
+    "notionPageId": "421abced5dee81ffab65cfce98051215",
+    "fingerprint": "notion|3fbc5ff9a6353f2e6e42"
   },
   {
     "date": "2026-11-17",
