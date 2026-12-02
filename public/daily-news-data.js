@@ -829,6 +829,27 @@ window.DAILY_NEWS_DATA=[
   },
   {
     "date": "2026-11-04",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "签约",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": "储能 集中共享储能 宁夏",
+    "company": "武汉天源集团",
+    "title": "武汉天源联合体签约宁夏灵武1GW/4GWh储能项目，金额36.4亿元",
+    "summary": "武汉天源(301127.SZ)公告称，公司作为联合体牵头方，与内蒙古银河电力安装、宁夏交通建设组成的联合体，与灵武市华新综合能源服务有限公司签订《灵武市1000MW/4000MWh集中共享储能项目设备+安装一体化项目合同》，合同总金额36.4亿元。项目位于宁夏灵武市白土岗乡，配套330kV升压站及约4.0公里线路，计划工期为2026年11月1日至2027年4月30日。",
+    "sourceName": "财闻网",
+    "sourceUrl": "https://www.caiwennews.com/article/1684985.shtml",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|武汉天源|灵武1GW-4GWh储能项目|36.4亿元|签约",
+    "id": "daily|2026-11-04|中国|武汉天源灵武储能签约",
+    "collectedAt": "2026-12-02T00:40:00Z"
+  },
+  {
+    "date": "2026-11-04",
     "country": "印度",
     "geo": "亚洲",
     "category": "同行动态",
@@ -894,6 +915,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-11-05T16:22:09.707Z",
     "notionPageId": "40fabced5dee810d9d4cd3fb1addad3a",
     "fingerprint": "notion|c9358488ac2bb088a36f"
+  },
+  {
+    "date": "2026-11-03",
+    "country": "南非",
+    "geo": "非洲",
+    "category": "同行动态",
+    "eventType": "出售",
+    "businessTags": [
+      "集中式",
+      "交易"
+    ],
+    "tags": "集中式 交易 自由州省 独立发电商",
+    "company": "PNE AG",
+    "title": "德国PNE出售南非自由州省250MW光伏项目",
+    "summary": "德国可再生能源开发商PNE AG将其位于南非自由州省（Free State）的250MW光伏项目出售给一家未披露名称的南非本地独立发电商（IPP），交易金额及预计并网时间均未披露。PNE表示交易后仍将协助买方推进项目至融资关闭。截至2026年6月，PNE在南非的开发管线约含2000MW光伏及2800MW风电项目，此前已于2024年出售同省的240MW Khauta项目。",
+    "sourceName": "PV Tech",
+    "sourceUrl": "https://www.pv-tech.org/pne-sells-250mw-solar-pv-plant-in-south-africa/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "南非|PNE AG|自由州250MW光伏项目|250MW|出售",
+    "id": "daily|2026-11-03|南非|PNE自由州光伏出售",
+    "collectedAt": "2026-12-02T00:40:00Z"
   },
   {
     "date": "2026-11-03",
@@ -985,6 +1028,29 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-11-08T20:05:12.646Z",
     "notionPageId": "40fabced5dee81b6960edcd28214c536",
     "fingerprint": "notion|3b2b0bd4ae0cb1ead9c8"
+  },
+  {
+    "date": "2026-11-02",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "同行动态",
+    "eventType": "融资",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "融资"
+    ],
+    "tags": "集中式 储能 融资 西澳大利亚 光储一体化",
+    "company": "Frontier Energy",
+    "title": "Frontier Energy签署2.8亿澳元债务融资，推进西澳Waroona光储一期",
+    "summary": "澳交所上市公司Frontier Energy(ASX:FHE)为其西澳大利亚Waroona可再生能源项目一期签署最高2.8亿澳元银团无追索权项目债务融资协议，由法国外贸银行(Natixis CIB)和三井住友银行牵头，含约2.5亿澳元建设及期限贷款、1300万澳元银行保函额度及1700万澳元偿债储备额度。一期配置132MW光伏及81.5MW/562MWh电池储能(时长约6.9小时)，电池由天合储能供应，Monford担任固定价总承包商，财务close预计2026年11月完成；二期约120MW光伏及80MW储能已获开发许可。",
+    "sourceName": "PV Tech",
+    "sourceUrl": "https://www.pv-tech.org/frontier-energy-signs-au280-million-debt-facility-for-waroona-solar-plus-storage-project-in-western-australia/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "澳大利亚|Frontier Energy|Waroona光储一期|2.8亿澳元|融资",
+    "id": "daily|2026-11-02|澳大利亚|Frontier Energy Waroona融资",
+    "collectedAt": "2026-12-02T00:40:00Z"
   },
   {
     "date": "2026-11-02",
@@ -1240,6 +1306,29 @@ window.DAILY_NEWS_DATA=[
   },
   {
     "date": "2026-10-28",
+    "country": "埃及",
+    "geo": "非洲",
+    "category": "同行动态",
+    "eventType": "融资",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "融资"
+    ],
+    "tags": "集中式 储能 融资 光储一体化 开发性金融",
+    "company": "Scatec",
+    "title": "Scatec获EBRD、AfDB、EIB共2.17亿美元融资，推进埃及Dandara光储一期",
+    "summary": "挪威可再生能源开发商Scatec联合欧洲复兴开发银行(EBRD)、非洲开发银行(AfDB)和欧洲投资银行(EIB)完成约2.17亿美元无追索权项目贷款，用于埃及Dandara光伏+储能项目一期建设，覆盖该期约2.71亿美元资本开支的八成。一期规模为569MW光伏配100MWh电池储能，电力将通过长期照付不议购电协议(PPA)供应国有企业Egyptalum，首批发电预计2028年上半年实现；项目全部投产后总规模将达1GW光伏及200MWh储能，总投资约6.5亿美元。",
+    "sourceName": "PV Tech",
+    "sourceUrl": "https://www.pv-tech.org/scatec-investment-banks-close-us217-million-investment-dandara-solar-plus-storage-project-egypt/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "埃及|Scatec-EBRD-AfDB-EIB|Dandara光储一期|2.17亿美元|融资",
+    "id": "daily|2026-10-28|埃及|Scatec Dandara光储融资",
+    "collectedAt": "2026-12-02T00:40:00Z"
+  },
+  {
+    "date": "2026-10-28",
     "country": "广东",
     "geo": "中国",
     "category": "市场信息",
@@ -1398,6 +1487,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-10-30T07:57:45.035Z",
     "notionPageId": "408abced5dee819fb033df0d7d31fd60",
     "fingerprint": "notion|1f23881cdb190a74da16"
+  },
+  {
+    "date": "2026-10-24",
+    "country": "越南",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "分布式",
+      "绿电"
+    ],
+    "tags": "分布式 绿电 屋顶光伏 地方配套政策",
+    "company": "越南政府办公厅",
+    "title": "越南要求各省年底前出台屋顶光伏自用补贴配套政策",
+    "summary": "越南政府办公厅发布10790/VPCP-CN号文件，要求各省市在2026年底前出台针对住户自用屋顶光伏的支持政策，以保障2027至2030年电力供应安全，总理呼吁加快屋顶光伏及电池储能系统部署以降低用电高峰负荷。文件未设全国统一补贴标准，具体形式和金额由各省根据《电力法》第22条自行决定；截至7月，仅北宁省和莱州省已出台相关政策，工贸部要求配套机制最迟于2027年3月31日前到位。",
+    "sourceName": "pv magazine",
+    "sourceUrl": "https://www.pv-magazine.com/2026/10/24/vietnam-orders-provinces-to-introduce-rooftop-solar-incentives-by-december-2026/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "越南|越南政府办公厅|10790号文屋顶光伏配套政策|2026年底截止|政策",
+    "id": "daily|2026-10-24|越南|屋顶光伏配套政策截止令",
+    "collectedAt": "2026-12-02T00:40:00Z"
   },
   {
     "date": "2026-10-23",
