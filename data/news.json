@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-02",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "同行动态",
+    "eventType": "合作",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "风电",
+      "储能"
+    ],
+    "company": "澳大利亚相关企业",
+    "title": "维斯塔斯与CIP旗下公司分别申报南澳两个风电项目联邦环评，合计规模最高900兆瓦",
+    "summary": "南澳大利亚两个风电项目已提交联邦《环境保护和生物多样性保护法》(EPBC)评估。其一为维斯塔斯澳大利亚开发公司(Vestas Development Australia)的Cleve风电场，位于艾尔半岛Cleve镇西北，约70台风机，装机最高500兆瓦，并配套最高240兆瓦储能，拟接入ElectraNet的Yadnarie变电站；其二为Copenhagen Infrastructure Partners(CIP)旗下Voyager Renewables的Black Range风电场，位于南澳东南部Keith镇附近，约50台风机，装机250-400兆瓦，项目区涉及SA Power Networks的33千伏线路及ElectraNet的275千伏输电线路。两项目均以私有农地为主，开发商已与土地所有者签署准入协议。 解读：反映该地区在容量投资计划(CIS)等支持政策下风电配储仍具较强投资吸引力。配套储能规模的常态化也印证澳洲风光项目标配储能的趋势。需关注EPBC环评及公众意见程序对项目落地周期的影响。",
+    "sourceName": "reneweconomy.com.au",
+    "sourceUrl": "https://reneweconomy.com.au/two-danish-giants-unveil-two-new-wind-proposals-for-australias-most-renewable-powered-state",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|42babced5dee816c9fa9ef924a51e37a",
+    "collectedAt": "2026-12-03T10:54:25.203Z",
+    "notionPageId": "42babced5dee816c9fa9ef924a51e37a",
+    "fingerprint": "notion|1292b6183b68575e1a04"
+  },
+  {
     "date": "2026-11-30",
     "country": "澳大利亚",
     "geo": "大洋洲",
@@ -77,6 +102,33 @@
     "collectedAt": "2026-11-30T10:54:47.411Z",
     "notionPageId": "427abced5dee8104a5b7d865a67ce211",
     "fingerprint": "notion|f858c65fe59b01a84d0d"
+  },
+  {
+    "date": "2026-11-28",
+    "country": "越南",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "融资",
+    "businessTags": [
+      "集中式",
+      "储能"
+    ],
+    "tags": [
+      "集中式光伏",
+      "储能",
+      "光伏"
+    ],
+    "company": "越南项目主体",
+    "title": "EVNGENCO3获批越南跨省Srepok 3水库100MW漂浮光伏+储能项目，投资8937万美元",
+    "summary": "越南电力集团（EVN）旗下发电三公司（EVNGENCO3）与当地投资方Digital Equipment JSC合作获林同省批准，在跨林同省Dak Wil乡与得乐省Ea Wer乡的Srepok 3水电站水库建设漂浮光伏项目，装机100MWac/124.126MWp，配套10MW/20MWh电池储能系统，总用地88公顷（其中81公顷为水面）。项目总投资2.31万亿越南盾（约8937万美元，人民币5.85亿元），其中自有资金占20%（EVNGENCO3占64%，Digital Equipment JSC占36%），其余80%为银行贷款。土地、环评等前期手续须于2027年二季度前完成，计划2028年三季度建成投运，运营期50年。地方要求投资方调整拟建220千伏送出线路走向，使其与既有500千伏 Krong Buk–Tay Ninh 1 线路径兼容后方可开工。 解读：越南正加速在水库区域推广\"水面光伏+储能\"以提高土地利用效率和电网灵活性，可关注越南漂浮式光伏细分市场对组件、浮体、防腐支架及配套BESS设备的需求。项目并网须配合500kV主干线路径调整才能开工，表明电网接入在越南大型新能源项目中也是落地的关键因素。",
+    "sourceName": "now.solar",
+    "sourceUrl": "https://now.solar/2026/11/28/central-vietnam-province-approves-evns-89-4-mln-floating-solar-power-project-theinvestor",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|428abced5dee8190bf3ffe38e3d3454c",
+    "collectedAt": "2026-12-03T10:54:25.203Z",
+    "notionPageId": "428abced5dee8190bf3ffe38e3d3454c",
+    "fingerprint": "notion|d2e8e2eb684a16b2bd77"
   },
   {
     "date": "2026-11-27",
