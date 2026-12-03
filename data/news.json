@@ -7541,5 +7541,32 @@
     "sourceSheet": "Notion·国内",
     "collectedAt": "2026-08-26T22:13:23+08:00",
     "notionPageId": "e2b151471fc445419c56ff598c2a91c9"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "美国",
+    "geo": "美洲",
+    "category": "同行动态",
+    "eventType": "收购",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "并购",
+      "资产组合",
+      "分布式"
+    ],
+    "company": "MN8 Energy",
+    "title": "MN8 Energy完成收购Greenbacker，资产组合达6.2GW",
+    "summary": "美国独立电力生产商MN8 Energy于2026年12月1日宣布已完成对Greenbacker Renewable Energy的收购，交易总对价最高约3.75亿美元，其中3.5亿美元于交割时支付，另有最多2500万美元与项目里程碑挂钩的或有对价，Greenbacker股东可选择现金、MN8份额或两者组合。合并后公司仍沿用MN8名称，首席执行官Jon Yoder继续留任，业务覆盖美国33个州，合计超过6.2GW的太阳能、储能、风电及分布式发电资产，其中约94%已签订长期购电协议。 解读：这是美国独立电力生产商通过并购快速扩大光伏+储能资产组合规模的典型案例，反映出美国可再生能源资产整合仍在持续，储能与分布式资产正成为并购标的的重要组成部分。",
+    "sourceName": "SEC 8-K (MN8 Energy新闻稿)",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001563922/000175392626002294/g086044_ex99-1.htm",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "美国|MN8 Energy|Greenbacker|收购|6.2GW",
+    "id": "daily|2026-12-01|美国|MN8收购Greenbacker",
+    "collectedAt": "2026-12-03T00:39:33.000Z"
   }
 ]
