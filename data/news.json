@@ -7593,5 +7593,104 @@
     "sourceSheet": "Notion·国内",
     "collectedAt": "2026-08-26T22:13:23+08:00",
     "notionPageId": "e2b151471fc445419c56ff598c2a91c9"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "出售",
+    "businessTags": [
+      "分布式",
+      "交易"
+    ],
+    "tags": [
+      "光伏电站转让",
+      "资产处置"
+    ],
+    "company": "锦浪科技",
+    "title": "锦浪科技一揽子转让9家光伏项目公司，涉及装机33.18MW",
+    "summary": "锦浪科技公告，全资子公司宁波锦浪智慧能源、浙江海速信息将持有的9家全资项目公司股权及配套光伏系统设备一揽子转让，涉及运营装机合计约33.18MW。其中8家项目公司100%股权作价6566.85万元，另1家作价416.36万元，光伏系统设备以不超过1.025亿元转让给湖北金融租赁。公司初步测算该交易预计产生税前利润约243.31万元，属于对募投项下存量电站的处置。",
+    "sourceName": "财经网(10jqka)",
+    "sourceUrl": "https://stock.10jqka.com.cn/20261201/c682428306.shtml",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|锦浪科技|9家光伏项目公司转让|33.18MW-6566.85万元|出售",
+    "id": "daily|2026-12-01|中国|锦浪科技光伏电站转让",
+    "collectedAt": "2026-12-04T00:35:20Z"
+  },
+  {
+    "date": "2026-11-30",
+    "country": "江苏",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "并网",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "压缩空气储能",
+      "接网工程"
+    ],
+    "company": "华能集团 / 国网常州供电公司",
+    "title": "国内最大容量压缩空气储能电站二期配套接网工程在常州竣工",
+    "summary": "华能金坛盐穴压缩空气储能发电二期项目配套接网工程在江苏常州正式竣工，国网常州供电公司完成多座220千伏变电站间隔扩建，新建双回线路约19公里、铁塔66基，实现两台机组配网工程全部竣工。该电站配有两台350兆瓦非补燃式机组，总装机700兆瓦，储能容量约280万千瓦时，为国内最大容量压缩空气储能电站，一期机组已于2025年9月实现送电。",
+    "sourceName": "新华网",
+    "sourceUrl": "https://www.news.cn/20261130/328b0e650a6d476ab2eaa66b0860b824/c.html",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|华能集团|金坛盐穴压缩空气储能二期|700MW-280万kWh|并网",
+    "id": "daily|2026-11-30|江苏|华能金坛储能二期接网",
+    "collectedAt": "2026-12-04T00:35:20Z"
+  },
+  {
+    "date": "2026-11-28",
+    "country": "云南",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "并网",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "全钒液流电池",
+      "构网型储能"
+    ],
+    "company": "南方电网储能股份有限公司",
+    "title": "云南首个构网型全钒液流储能电站宝华站建成并网",
+    "summary": "位于云南丽江华坪产业园区的宝华储能电站建成并网，由南方电网储能股份有限公司投资建设，规模为100兆瓦/400兆瓦时，是云南首个构网型全钒液流电池储能电站。电站目前处于动态调试和并网试验阶段，计划于年底前正式投产。",
+    "sourceName": "科技日报",
+    "sourceUrl": "https://www.stdaily.com/web/gdxw/2026-11/29/content_621253.html",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|南方电网储能|丽江华坪宝华储能电站|100MW-400MWh|并网",
+    "id": "daily|2026-11-28|云南|宝华全钒液流储能并网",
+    "collectedAt": "2026-12-04T00:35:20Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "同行动态",
+    "eventType": "出售",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "并购",
+      "资产出售"
+    ],
+    "company": "ib vogt / 汇丰资产管理(HSBC AM)",
+    "title": "ib vogt将澳大利亚逾4GW光伏与储能业务出售给汇丰资产管理",
+    "summary": "德国开发商ib vogt同意将其澳大利亚可再生能源业务出售给汇丰资产管理(HSBC Asset Management)，后者将以此组建新平台Vantura Energy。该业务组合分布于新南威尔士、维多利亚和塔斯马尼亚，含逾2GW已进入近期开工阶段的光伏、混合及储能项目，以及约2GW早期阶段资产。ib vogt表示此举是为集中资金用于自持自建项目，交易预计于12月中旬完成交割。",
+    "sourceName": "PV Tech",
+    "sourceUrl": "https://www.pv-tech.org/ib-vogt-sells-4gw-australian-solar-bess-business-to-hsbc/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "澳大利亚|ib vogt-HSBC Asset Management|Vantura Energy|4GW|出售",
+    "id": "daily|2026-12-01|澳大利亚|ib vogt澳洲业务出售HSBC",
+    "collectedAt": "2026-12-04T00:35:20Z"
   }
 ]
