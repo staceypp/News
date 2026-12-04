@@ -1,5 +1,28 @@
 window.DAILY_NEWS_DATA=[
   {
+    "date": "2026-12-03",
+    "country": "越南",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "集中式",
+      "储能"
+    ],
+    "tags": "集中式 储能 集中式光伏 储能 宏观与国际局势",
+    "company": "越南政策机构",
+    "title": "越南能源研究院提出PDP8修订草案，2030年光伏目标上调至62-82GW",
+    "summary": "越南工贸部下属能源研究院发布《2021-2030年国家电力发展规划（展望2050年）》修订第四版草案摘要报告，到2030年光伏装机目标定为6200-8200万千瓦(62-82GW)，陆上及近海风电1500-3860万千瓦(15-38.6GW)，储能1330-2510万千瓦(13.3-25.1GW)；2050年光伏目标进一步升至3.11-3.95亿千瓦(311-395GW)。计划出台电价框架和激励机制，鼓励发展太阳能，重点在越南北部地区，范围涵盖地面电站、水上光伏和屋顶光伏。对电池储能及抽水蓄能实行容量电价与辅助服务补偿，既适用于配套储能，也适用于独立储能。报告估算，2026-2050年光伏发展所需总投资约1420亿美元（人民币约1万亿元）。 解读：该草案目前仍为建议稿，尚未正式获批。若该草案获批，越南2030年光伏目标较此前规划大幅上调，且特别强调北部地区光储一体化项目的支持，将直接提升项目收益率及融资可行性。",
+    "sourceName": "en.vneconomy.vn",
+    "sourceUrl": "https://en.vneconomy.vn/proposal-calls-for-expanding-solar-power-capacity-to-up-to-82-gw-by-2030.htm",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|42cabced5dee81089f63e1c3d75c7e45",
+    "collectedAt": "2026-12-04T08:50:27.923Z",
+    "notionPageId": "42cabced5dee81089f63e1c3d75c7e45",
+    "fingerprint": "notion|5fb3ad337e9d34df4b57"
+  },
+  {
     "date": "2026-12-02",
     "country": "澳大利亚",
     "geo": "大洋洲",
@@ -20,6 +43,29 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-12-03T10:54:25.203Z",
     "notionPageId": "42babced5dee816c9fa9ef924a51e37a",
     "fingerprint": "notion|1292b6183b68575e1a04"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "云南",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "开工",
+    "businessTags": [
+      "算电协同",
+      "绿电直连"
+    ],
+    "tags": "算电协同 绿电直连 算电协同 绿电直连 云南",
+    "company": "云南项目主体",
+    "title": "中广核云南玉溪绿电直连算电协同智算中心开工，一期算力3600P",
+    "summary": "12月2日，中广核云南新能源有限公司投资建设的云南省首个“绿电直连+算电协同”智算中心项目在玉溪市红塔区研和工业园区开工。项目一期算力规模3600P，用电负荷7.49兆瓦，年用电量约5992万千瓦时；二期规模与一期持平，两期合计算力7200P、用电负荷14.98兆瓦、年用电量约1.2亿千瓦时。项目由中广核拖甸风电场二期直供绿电，直连绿电占比约60%，叠加绿证交易后全年绿电占比可达80%以上。玉溪将依托该项目打造对接老挝、泰国、缅甸的跨境“来数加工”算力枢纽，首批算力已签约服务国内头部大模型企业。 解读：标志着风电场直供电力与大模型算力需求的直接耦合从政策文件走向实际落地工程，也打开了“发电+供算”一体化的新商业模式。尤其对云南弃风弃光压力较大、同时具备面向东南亚算力输出区位优势的省份有示范意义。",
+    "sourceName": "cpnn.com.cn",
+    "sourceUrl": "https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261202_1930897.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42babced5dee81a0a26fd30419465276",
+    "collectedAt": "2026-12-04T08:50:27.923Z",
+    "notionPageId": "42babced5dee81a0a26fd30419465276",
+    "fingerprint": "notion|5ef8112afc442942f068"
   },
   {
     "date": "2026-11-30",
