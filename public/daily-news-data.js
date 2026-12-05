@@ -68,6 +68,94 @@ window.DAILY_NEWS_DATA=[
     "fingerprint": "notion|5ef8112afc442942f068"
   },
   {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "交易"
+    ],
+    "tags": "交易 虚拟电厂 电力市场 电力交易",
+    "company": "国家发展改革委/国家能源局",
+    "title": "发改委、能源局印发指引，明确虚拟电厂可自主参与电力市场交易",
+    "summary": "国家发展改革委办公厅、国家能源局综合司联合印发《虚拟电厂参与电力市场交易工作指引》（发改办能源〔2026〕814号），于12月1日发布。指引明确虚拟电厂可根据自身调节能力和技术条件，按市场规则自主参与省内及跨省跨区交易；参与电能量市场需具备售电公司资质，并按规定向电力交易机构提交履约保障凭证。国家能源局相关负责人表示，截至2026年6月底，全国已建成并投运虚拟电厂项目592个，同比增长78.9%，最大调节能力达2042.8万千瓦。 解读：该指引进一步打通虚拟电厂参与中长期及现货市场交易的制度通道，有望加快分布式资源、储能等聚合主体的市场化变现节奏。",
+    "sourceName": "国家发展改革委",
+    "sourceUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|虚拟电厂|电力市场交易指引|814号|政策",
+    "id": "daily|2026-12-01|中国|虚拟电厂交易指引",
+    "collectedAt": "2026-12-05T00:35:28.000Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "意大利",
+    "geo": "欧洲",
+    "category": "同行动态",
+    "eventType": "收购",
+    "businessTags": [
+      "集中式",
+      "交易"
+    ],
+    "tags": "集中式 交易 风电 光伏 资产出售 欧洲",
+    "company": "壳牌/道达尔能源",
+    "title": "壳牌完成向道达尔能源出售欧洲陆上可再生能源业务",
+    "summary": "壳牌(Shell)于12月初宣布，已完成将其欧洲陆上可再生能源业务出售给道达尔能源(TotalEnergies)的交易，该交易最早于8月3日宣布。标的资产覆盖意大利、荷兰、西班牙及英国，包括约500MW已运营或在建的光伏及风电项目，以及约3.5GW开发管线；交易具体金额未披露。道达尔能源同期还将旗下一个1.2GW欧洲陆上风光组合50%股权以约18亿欧元企业价值出售给KKR；壳牌则保留Holland Hydrogen 1、挪威Northern Lights碳捕集等项目及LNG业务。 解读：壳牌持续收缩陆上风光资产、聚焦LNG与碳捕集等业务，道达尔能源则借此扩大欧洲可再生能源资产规模，体现国际油气巨头在新能源资产配置上的分化策略。",
+    "sourceName": "Shell",
+    "sourceUrl": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-completes-sale-of-european-onshore-renewables-portfolio-to-totalenergies.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "欧洲|壳牌|道达尔能源|欧洲陆上可再生能源|收购",
+    "id": "daily|2026-12-01|意大利|壳牌出售陆上可再生能源",
+    "collectedAt": "2026-12-05T00:35:28.000Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "同行动态",
+    "eventType": "收购",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "交易"
+    ],
+    "tags": "集中式 储能 交易 光伏 储能 资产收购 独立电力生产商",
+    "company": "HSBC资产管理/ib vogt",
+    "title": "汇丰资产管理收购德国ib vogt澳大利亚4GW光储业务",
+    "summary": "汇丰资产管理(HSBC AM)于12月1日宣布，已签署协议收购德国可再生能源开发商ib vogt在澳大利亚的可再生能源业务，项目组合约4GW，覆盖新南威尔士、维多利亚及塔斯马尼亚州，其中2GW以上为较成熟的光伏、储能及光储一体项目，另有约2GW处于早期开发阶段。汇丰资产管理将以该组合为基础设立新平台Vantura Energy，作为一体化开发商及独立电力生产商运营；ib vogt自2016年进入澳大利亚市场以来已建成超500MW光伏项目。交易对价未披露，预计12月中旬完成交割。 解读：外资资产管理机构持续加码澳洲光储资产，反映当地光储一体化项目仍具备较强的融资与退出吸引力。",
+    "sourceName": "PV Tech",
+    "sourceUrl": "https://www.pv-tech.org/ib-vogt-sells-4gw-australian-solar-bess-business-to-hsbc/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "澳大利亚|ib vogt|HSBC资产管理|4GW|收购",
+    "id": "daily|2026-12-01|澳大利亚|HSBC收购ibvogt",
+    "collectedAt": "2026-12-05T00:35:28.000Z"
+  },
+  {
+    "date": "2026-11-30",
+    "country": "全球",
+    "geo": "全球",
+    "category": "市场信息",
+    "eventType": "行业趋势",
+    "businessTags": [
+      "集中式",
+      "储能"
+    ],
+    "tags": "集中式 储能 BloombergNEF 光伏市场 装机预测",
+    "company": "BloombergNEF",
+    "title": "BNEF报告：2026年全球光伏装机预测下调至556GW",
+    "summary": "BloombergNEF(BNEF)11月30日发布2026年第四季度全球光伏市场展望报告《Big and Slowing》，将2026年全球新增光伏装机预测下调至约556GW，较2025年的655GW下降约100GW，为近十年来首次出现年度下滑。报告指出中国市场是主因：受新能源上网电价市场化改革等政策影响，中国光伏装机预期大幅走弱，叠加其他主要市场趋于饱和、弃光率上升及光伏现货电价走低，全年预测数字较此前的584GW进一步下调。印度、韩国、南非及尼日利亚等市场预测上调部分抵消了跌幅，储能市场持续高速扩张但尚未带动光伏装机回升。 解读：全球光伏需求增速放缓的趋势在2026年进一步确认，中国政策驱动的电价市场化改革正深刻重塑全球光伏投资节奏，产业链企业需更加关注海外多元化市场及储能配套机会。",
+    "sourceName": "PV Tech",
+    "sourceUrl": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "全球|BloombergNEF|556GW|光伏市场低迷|行业趋势",
+    "id": "daily|2026-11-30|全球|BNEF光伏市场低迷",
+    "collectedAt": "2026-12-05T00:35:28.000Z"
+  },
+  {
     "date": "2026-11-30",
     "country": "澳大利亚",
     "geo": "大洋洲",
