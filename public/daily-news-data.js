@@ -68,6 +68,50 @@ window.DAILY_NEWS_DATA=[
     "fingerprint": "notion|5ef8112afc442942f068"
   },
   {
+    "date": "2026-12-02",
+    "country": "上海",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": "储能 储能 虚拟电厂 上海",
+    "company": "上海政策机构",
+    "title": "上海市公示2026年新型电力系统调节能力拟拨付奖励资金，覆盖虚拟电厂、V2G与新型储能",
+    "summary": "上海市发改委根据《上海市新型电力系统调节能力奖励资金管理办法》，组织开展2026年度奖励资金申报审核工作，对拟拨付奖励予以公示，公示期为2026年12月2日至8日。奖励范围涵盖虚拟电厂资源聚合平台（1365 万元）、V2G（车网互动）调节能力（285万元）及新型储能高比例先进技术（4303万元）三类专项奖励资金表。 解读：体现了地方政府通过财政激励手段引导多元调节资源参与系统平衡，而不仅仅依赖传统独立储能；对参与虚拟电厂聚合和V2G业务的企业而言，这类专项资金是评估上海区域项目经济性的重要补充收入来源。虚拟电厂资源聚合平台奖励清单涉及国电投、华能、中广核、申能、国网、协鑫、电管家、特来电、小桔、蔚来等。",
+    "sourceName": "fgw.sh.gov.cn",
+    "sourceUrl": "https://fgw.sh.gov.cn/fgw_gsgg/20261202/f7cda7da89f14740b70367ddf5185758.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42cabced5dee81f8a4d5d68f2fbe7c91",
+    "collectedAt": "2026-12-07T10:52:01.557Z",
+    "notionPageId": "42cabced5dee81f8a4d5d68f2fbe7c91",
+    "fingerprint": "notion|2f2fd1eabfa2e3697fe7"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "河北",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "投运",
+    "businessTags": [
+      "分布式"
+    ],
+    "tags": "分布式 分布式 河北",
+    "company": "河北相关企业",
+    "title": "晶澳智慧能源秦皇岛戴卡兴龙二期3.26MW分布式光伏项目并网",
+    "summary": "12月2日，由晶澳智慧能源投资建设的秦皇岛戴卡兴龙二期3.26MW分布式光伏发电项目成功并网。项目投运后，25年总发电量约9000.5万度，年均发电量约360.02万度。 解读：本次并网体现了晶澳智慧能源在河北沿海地区分布式业务的持续推进能力。",
+    "sourceName": "news.metal.com",
+    "sourceUrl": "https://news.metal.com/newscontent/RBFJLPECFVMWDVUPWLM275Z4TBK74VILVBB2MDA-smm-pv-news-qinhuangdao-dicastal-xinglong-phase-ii-326-mw-distributed-pv-project-successfully-connected-to-grid",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42eabced5dee81f8bc5efa2948a10dfe",
+    "collectedAt": "2026-12-07T10:52:01.557Z",
+    "notionPageId": "42eabced5dee81f8bc5efa2948a10dfe",
+    "fingerprint": "notion|7e69c4b2118f15fe1c7a"
+  },
+  {
     "date": "2026-11-30",
     "country": "澳大利亚",
     "geo": "大洋洲",
@@ -511,6 +555,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-11-23T10:08:26.340Z",
     "notionPageId": "41fabced5dee81159f03ed154a9fc6bc",
     "fingerprint": "notion|66495afb0a0817df8737"
+  },
+  {
+    "date": "2026-11-19",
+    "country": "内蒙古",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "开工",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": "集中式 集中式 内蒙古",
+    "company": "内蒙古项目主体",
+    "title": "内蒙古乌兰察布废止3个新能源项目，合计规模405.3MW",
+    "summary": "乌兰察布市发展和改革委员会发布《关于废止乌兰察布市2026年度部分新能源项目的公告》，公告显示共有3个新能源项目被废止，合计规模405.3MW。分别为蒙新景鑫（乌兰察布）新材料有限公司化德县33.6万千瓦源网荷储一体化项目、内蒙古华电乌兰察布察右前旗玫瑰营风电场一期49.3MW发电工程改造升级项目和察右后旗20MW分散式风电项目。 解读：并未披露项目废止的具体原因，通常源于项目未按期开工建设、未完成相关核准备案手续或企业主动放弃等原因，是地方政府清理存量低效新能源指标、腾退用地和消纳空间给其他新项目的常规操作。",
+    "sourceName": "fgw.wulanchabu.gov.cn",
+    "sourceUrl": "https://fgw.wulanchabu.gov.cn/tzgg/2042517.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42eabced5dee8110b356c871e9bbebbc",
+    "collectedAt": "2026-12-07T10:52:01.557Z",
+    "notionPageId": "42eabced5dee8110b356c871e9bbebbc",
+    "fingerprint": "notion|5d52b457c816d0ae7690"
   },
   {
     "date": "2026-11-18",
