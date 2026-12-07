@@ -7672,5 +7672,206 @@
     "sourceSheet": "Notion·国内",
     "collectedAt": "2026-08-26T22:13:23+08:00",
     "notionPageId": "e2b151471fc445419c56ff598c2a91c9"
+  },
+  {
+    "date": "2026-12-04",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "集中式",
+      "分布式"
+    ],
+    "tags": [
+      "电网接入",
+      "部门规章"
+    ],
+    "company": "国家发展改革委 / 国家能源局",
+    "title": "电网公平开放监管办法升格为部门规章，2027年起施行",
+    "summary": "国家发展改革委、国家能源局近日联合发布新修订的《电网公平开放监管办法》，将自2027年1月1日起施行。新规由此前的规范性文件升格为部门规章，细化了电网企业8种违规情形并设置相应行政处罚措施，同时明确接网工程投资主体及回购规定、并网验收要求，并要求电网企业建设线上办理服务平台。分布式光伏等小型项目接入环节将被简化，无需单独签订接网工程协议。",
+    "sourceName": "新华网",
+    "sourceUrl": "https://www.news.cn/20261204/fd3ec628a4fa4bda84e3736cca156209/c.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|国家发展改革委-国家能源局|电网公平开放监管办法修订|部门规章|政策",
+    "id": "daily|2026-12-04|中国|电网公平开放新规",
+    "collectedAt": "2026-12-07T00:34:30Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "交易",
+      "储能"
+    ],
+    "tags": [
+      "虚拟电厂",
+      "电力市场"
+    ],
+    "company": "国家发展改革委 / 国家能源局",
+    "title": "两部门印发虚拟电厂参与电力市场交易工作指引",
+    "summary": "国家发展改革委办公厅、国家能源局综合司联合印发《虚拟电厂参与电力市场交易工作指引》（发改办能源〔2026〕814号），推动虚拟电厂在公平承担相关费用前提下常态化、规模化参与电力市场。指引共7个部分，建立虚拟电厂、聚合单元、聚合资源三层注册体系，并明确虚拟电厂可按市场规则自主参与省内及跨省跨区交易。截至2026年6月底，全国已投运虚拟电厂项目达592个，最大调节能力2042.8万千瓦。",
+    "sourceName": "国家发展改革委",
+    "sourceUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|国家发展改革委-国家能源局|虚拟电厂参与电力市场交易工作指引|发改办能源2026年814号|政策",
+    "id": "daily|2026-12-01|中国|虚拟电厂入市指引",
+    "collectedAt": "2026-12-07T00:34:30Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "出售",
+    "businessTags": [
+      "分布式",
+      "绿电",
+      "交易"
+    ],
+    "tags": [
+      "资产挂牌",
+      "战略转型"
+    ],
+    "company": "南网能源",
+    "title": "南网能源拟挂牌转让540MW绿电资产，账面值11.28亿元",
+    "summary": "南网能源公告称，拟通过北交所公开挂牌转让1个分布式光伏项目资产及14个绿电项目公司股权，合计装机约540MW，账面价值约11.28亿元，其中14家项目公司股权评估增值8810.85万元。公司明确2026年起不再新增持有光伏等智慧绿电项目，本次挂牌尚未签约，受让方及最终成交价待定。",
+    "sourceName": "东方财富网",
+    "sourceUrl": "https://wap.eastmoney.com/a/202612023945325295.html",
+    "sourceType": "company",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|南网能源|540MW绿电资产挂牌转让|11.28亿元|出售",
+    "id": "daily|2026-12-01|中国|南网能源绿电资产挂牌",
+    "collectedAt": "2026-12-07T00:34:30Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "出售",
+    "businessTags": [
+      "分布式",
+      "交易"
+    ],
+    "tags": [
+      "资产处置",
+      "募投项目"
+    ],
+    "company": "锦浪科技",
+    "title": "锦浪科技一揽子转让9家光伏项目公司，装机33.18MW",
+    "summary": "锦浪科技公告，全资子公司宁波锦浪智慧和浙江海速拟一揽子转让9家光伏项目公司股权及光伏系统设备，涉及运营装机约33.18MW，用于处置2022年定增募投项目下部分光伏电站。其中8家公司100%股权作价6566.85万元转让给湖北汉圆新能源，另1家股权作价416.36万元；相关光伏系统设备拟转让给湖北金融租赁，公司预计产生税前利润约243.31万元。",
+    "sourceName": "同花顺财经",
+    "sourceUrl": "https://stock.10jqka.com.cn/20261201/c682428306.shtml",
+    "sourceType": "company",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|锦浪科技|转让9家光伏项目公司股权及设备|33.18MW|出售",
+    "id": "daily|2026-12-01|中国|锦浪科技光伏电站转让",
+    "collectedAt": "2026-12-07T00:34:30Z"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "法属圭亚那",
+    "geo": "美洲",
+    "category": "同行动态",
+    "eventType": "开发",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "航天基地",
+      "TotalEnergies"
+    ],
+    "company": "Saft（道达尔能源子公司）",
+    "title": "Saft将为法属圭亚那库鲁航天中心供应18MW/40MWh储能系统",
+    "summary": "道达尔能源旗下Saft宣布将为法属圭亚那库鲁航天中心（欧洲航天发射场）供应18MW/40MWh电池储能系统，由8个Intensium Flex储能集装箱组成，系统将与现有光伏设施联动，在火箭发射期间减少对燃油发电的依赖。项目预计每年可减少约8000吨二氧化碳排放，由Eiffage Energie Systèmes负责施工安装，计划2027年内完成交付和调试。",
+    "sourceName": "Energy-Storage.news",
+    "sourceUrl": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "法属圭亚那|Saft-道达尔能源|库鲁航天中心储能项目|18MW40MWh|开发",
+    "id": "daily|2026-12-02|法属圭亚那|Saft航天中心储能",
+    "collectedAt": "2026-12-07T00:34:30Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "英国",
+    "geo": "欧洲",
+    "category": "同行动态",
+    "eventType": "出售",
+    "businessTags": [
+      "集中式",
+      "交易"
+    ],
+    "tags": [
+      "资产出售",
+      "机构投资者"
+    ],
+    "company": "Foresight Solar Fund",
+    "title": "Foresight Solar出售英国35MW光伏电站，交易额3400万英镑",
+    "summary": "英国Foresight Solar Fund宣布完成英国Wiltshire地区35MW光伏电站Port Farm的出售，交易对价3400万英镑，折合每兆瓦约98万英镑，买方为第三方机构投资者管理的私募基金。该交易是Foresight Solar持续优化资产组合、回收资本的又一案例。",
+    "sourceName": "Solar Power Portal",
+    "sourceUrl": "https://www.solarpowerportal.co.uk/solar-projects/foresight-solar-sells-35mw-uk-solar-farm-for-34-million",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "英国|Foresight Solar|Port Farm光伏电站出售|3400万英镑|出售",
+    "id": "daily|2026-12-01|英国|Foresight光伏电站出售",
+    "collectedAt": "2026-12-07T00:34:30Z"
+  },
+  {
+    "date": "2026-12-04",
+    "country": "芬兰",
+    "geo": "欧洲",
+    "category": "同行动态",
+    "eventType": "收购",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "项目并购",
+      "CATL"
+    ],
+    "company": "Anchor Energy Partners / Usva Energia",
+    "title": "Anchor Energy收购芬兰100MW/308MWh储能项目多数股权",
+    "summary": "新成立的投资平台Anchor Energy Partners完成其首笔投资，收购芬兰开发商Usva Energia旗下100MW/308MWh Holmanmaa储能项目多数股权，荷兰Triodos能源转型欧洲基金持有少数股权，交易金额未披露。该项目已取得全部关键许可、土地权及100MW电网接入协议，Merus Power将担任EPC总包并提供长期运维服务，奥地利Kommunalkredit银行提供优先担保贷款，项目预计2028年春季投运。",
+    "sourceName": "ESS News",
+    "sourceUrl": "https://www.ess-news.com/2026/12/04/anchor-energy-purchases-308-mwh-finnish-bess-as-a-ready-to-build-use-catl-as-oem/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "芬兰|Anchor Energy-Usva Energia|Holmanmaa储能项目收购|100MW308MWh|收购",
+    "id": "daily|2026-12-04|芬兰|Holmanmaa储能收购",
+    "collectedAt": "2026-12-07T00:34:30Z"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "市场信息",
+    "eventType": "招标",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "容量投资计划",
+      "光储"
+    ],
+    "company": "澳大利亚联邦政府（容量投资计划 CIS）",
+    "title": "澳大利亚CIS第九轮招标达成5.4GW风光项目，含6.5GWh储能",
+    "summary": "澳大利亚联邦政府容量投资计划（CIS）第9轮招标结果于12月2日公布，共17个风光项目中标，合计约5.4GW，超过5GW招标目标；其中7个项目为光伏配储能的混合项目，合计新增约6.5GWh储能容量。昆士兰州中标项目最多，达10个项目合计3.6GW，其余分布在维多利亚州、南澳州等地，所有中标项目仍须签署CIS协议并完成融资、审批等后续工作。",
+    "sourceName": "ESS News",
+    "sourceUrl": "https://www.ess-news.com/2026/12/02/australia-awards-6-5-gwh-of-storage-in-cis-tender/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "澳大利亚|CIS-Tender9|风光储能招标结果|5.4GW6.5GWh|招标",
+    "id": "daily|2026-12-02|澳大利亚|CIS第九轮招标",
+    "collectedAt": "2026-12-07T00:34:30Z"
   }
 ]
