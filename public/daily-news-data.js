@@ -1,6 +1,29 @@
 window.DAILY_NEWS_DATA=[
   {
     "date": "2026-12-03",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "签约",
+    "businessTags": [
+      "算电协同",
+      "AIDC",
+      "绿电"
+    ],
+    "tags": "算电协同 AIDC 绿电 数据中心 内蒙古 乌兰察布",
+    "company": "中金数据 / HEC集团 / 乌兰察布市人民政府",
+    "title": "中金数据、HEC与乌兰察布市政府签约共建绿电直供算力产业集群",
+    "summary": "12月3日，中金数据集团、HEC集团与内蒙古乌兰察布市人民政府签署协议，三方计划在当地共建由专用绿电专线直供的垂直一体化产业集群，涵盖吉瓦级低碳人工智能数据中心园区和HEC电极箔生产基地。乌兰察布此前已汇聚中金数据等数十个算力项目，截至今年10月中旬当地算力投运规模约19万P、绿电占比约67%。 解读：该签约延续了乌兰察布“绿电+算力+产业”的招商路径，把绿电直连从单一数据中心供电扩展到制造业与算力联动的园区级一体化模式，具体投资金额和建设时间表以企业或当地政府正式公告为准。",
+    "sourceName": "Barchart（转载企业联合声明）",
+    "sourceUrl": "https://www.barchart.com/story/news/36587764/chindata-and-hec-deepen-collaboration-with-ai-compute-projects-in-shaoguan-and-ulanqab",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|中金数据-HEC-乌兰察布市政府|绿电直供算力产业集群签约|12月3日|签约",
+    "id": "daily|2026-12-03|中国|中金数据HEC乌兰察布签约",
+    "collectedAt": "2026-12-08T00:35:46Z"
+  },
+  {
+    "date": "2026-12-03",
     "country": "越南",
     "geo": "亚洲",
     "category": "市场信息",
@@ -21,6 +44,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-12-04T08:50:27.923Z",
     "notionPageId": "42cabced5dee81089f63e1c3d75c7e45",
     "fingerprint": "notion|5fb3ad337e9d34df4b57"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "意大利",
+    "geo": "欧洲",
+    "category": "同行动态",
+    "eventType": "合作",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": "储能 交易 路线合作 MACSE",
+    "company": "Nadara / Entrix",
+    "title": "Nadara与Entrix合作，目标2029年前在意大利部署超3GW储能",
+    "summary": "德国电池交易与优化商Entrix与总部位于伦敦和米兰的独立发电商Nadara于12月2日宣布合作，目标到2029年在意大利推动超过3GW的签约电池储能容量。Entrix负责批发市场、辅助服务、容量市场及意大利长时储能招标机制(MACSE)下的交易与优化,Nadara提供财务担保和调度基础设施,双方还可为客户提供托管协议、收益下限等承购结构。Entrix目前在意大利已有500MW储能项目计划自2027年起投运,另有数百兆瓦正在洽谈。 解读：这是欧洲“开发商+交易优化商”分工模式在意大利储能市场的又一落地案例，反映意大利储能项目正从单一开发转向路线化、规模化的承购与交易服务。",
+    "sourceName": "ESS News",
+    "sourceUrl": "https://www.ess-news.com/2026/12/02/german-battery-trader-ipp-target-3-gw-of-italian-storage-contracts/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "意大利|Nadara-Entrix|储能路线合作3GW目标2029|合作",
+    "id": "daily|2026-12-02|意大利|Nadara-Entrix储能合作",
+    "collectedAt": "2026-12-08T00:35:46Z"
   },
   {
     "date": "2026-12-02",
@@ -110,6 +155,72 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-12-07T10:52:01.557Z",
     "notionPageId": "42eabced5dee81f8bc5efa2948a10dfe",
     "fingerprint": "notion|7e69c4b2118f15fe1c7a"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "交易",
+      "储能"
+    ],
+    "tags": "交易 储能 虚拟电厂 电力现货市场",
+    "company": "国家发展改革委 / 国家能源局",
+    "title": "两部门印发虚拟电厂参与电力市场交易工作指引",
+    "summary": "国家发展改革委办公厅、国家能源局综合司联合印发《虚拟电厂参与电力市场交易工作指引》（发改办能源〔2026〕814号），这是继2025年3月指导意见后国家层面第二份虚拟电厂专项文件。文件以聚合单元为基本单位，按响应时间、调节能力等指标分为直控型、小时响应型和日前响应型，明确虚拟电厂可自主参与省内及跨省跨区中长期和现货交易，鼓励以报量报价方式参与日前现货市场；参与电能量市场须具备售电公司资质并提交履约保障凭证。 解读：这是统一虚拟电厂入市规则的顶层文件，有助于解决此前各地主体定位、分级标准、注册条件差异较大的问题，推动虚拟电厂从示范向常态化规模化参与电力市场过渡。",
+    "sourceName": "国家发展改革委",
+    "sourceUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|国家发展改革委-国家能源局|虚拟电厂参与电力市场交易工作指引|发改办能源2026年814号|政策",
+    "id": "daily|2026-12-01|中国|虚拟电厂入市工作指引",
+    "collectedAt": "2026-12-08T00:35:46Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "美国",
+    "geo": "美洲",
+    "category": "同行动态",
+    "eventType": "收购",
+    "businessTags": [
+      "集中式",
+      "储能"
+    ],
+    "tags": "集中式 储能 收购 企业合并",
+    "company": "MN8 Energy / Greenbacker Renewable Energy",
+    "title": "MN8 Energy完成收购Greenbacker，组合规模扩至约6GW",
+    "summary": "MN8 Energy于12月1日完成对Greenbacker Renewable Energy的收购，交易总额最高约3.75亿美元，其中成交时支付3.5亿美元现金及股权，另设最高2500万美元里程碑付款，Greenbacker股东可获现金部分上限约1.127亿美元，超出部分以MN8股权支付。合并后公司资产规模约6GW，分布于美国33个州，约94%运营产能已签长期合同，另有约9.3GW开发管线；该交易于2026年7月首次公布。 解读：这是美国分布式与集中式清洁能源资产整合提速的又一案例，交易完成后MN8在企业级清洁电力与储能资产组合上的规模和合同覆盖率进一步提升。",
+    "sourceName": "Solar Builder",
+    "sourceUrl": "https://solarbuildermag.com/news/mn8-energy-closes-acquisition-of-greenbacker-renewable-energy/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "美国|MN8Energy-Greenbacker|收购完成|3.75亿美元约6GW|收购",
+    "id": "daily|2026-12-01|美国|MN8收购Greenbacker",
+    "collectedAt": "2026-12-08T00:35:46Z"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "荷兰",
+    "geo": "欧洲",
+    "category": "同行动态",
+    "eventType": "收购",
+    "businessTags": [
+      "集中式",
+      "绿电"
+    ],
+    "tags": "集中式 绿电 收购 陆上新能源",
+    "company": "TotalEnergies / Shell",
+    "title": "TotalEnergies完成收购Shell荷兰陆上新能源资产，装机253MW",
+    "summary": "壳牌(Shell)12月1日宣布完成向法国TotalEnergies出售其欧洲陆上新能源业务，TotalEnergies同时确认已完成收购壳牌荷兰陆上新能源资产，包括6个光伏电站和1个光伏风电混合电站，总装机253MW。该交易于2026年8月首次公布，彼时披露的组合覆盖意大利、荷兰、西班牙、英国，运营及开发阶段资产约4GW；双方均未披露交易价格。 解读：这是壳牌回收资本、聚焦核心业务的持续动作之一，也是TotalEnergies扩大欧洲已建成及开发阶段新能源资产组合的又一步，交易完成节奏符合此前“年底前完成”的预期。",
+    "sourceName": "Shell",
+    "sourceUrl": "https://www.shell.com/news-and-insights/newsroom/news-and-media-releases/2026/shell-completes-sale-of-european-onshore-renewables-portfolio-to-totalenergies.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "荷兰|TotalEnergies-Shell|欧洲陆上新能源资产收购完成|253MW|收购",
+    "id": "daily|2026-12-01|荷兰|TotalEnergies收购Shell资产",
+    "collectedAt": "2026-12-08T00:35:46Z"
   },
   {
     "date": "2026-11-30",
