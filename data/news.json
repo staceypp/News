@@ -7748,5 +7748,190 @@
     "sourceSheet": "Notion·国内",
     "collectedAt": "2026-08-26T22:13:23+08:00",
     "notionPageId": "e2b151471fc445419c56ff598c2a91c9"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "交易",
+      "储能"
+    ],
+    "tags": [
+      "虚拟电厂",
+      "电力市场",
+      "国家发改委",
+      "国家能源局"
+    ],
+    "company": "国家发展改革委 / 国家能源局",
+    "title": "两部门印发《虚拟电厂参与电力市场交易工作指引》",
+    "summary": "国家发展改革委办公厅、国家能源局综合司12月1日联合印发《虚拟电厂参与电力市场交易工作指引》（发改办能源〔2026〕814号），明确虚拟电厂调节能力分级、入市注册流程、结算方式及信息披露等7方面规则，推动虚拟电厂常态化规模化参与省内及跨省跨区电力市场交易。截至今年6月底，全国已建成并投运虚拟电厂项目592个，最大调节能力达2042.8万千瓦。",
+    "sourceName": "国家发展改革委",
+    "sourceUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|国家发改委-国家能源局|虚拟电厂参与电力市场交易工作指引|发改办能源2026年814号|政策",
+    "id": "daily|2026-12-01|中国|虚拟电厂入市指引",
+    "collectedAt": "2026-12-09T00:35:14Z"
+  },
+  {
+    "date": "2026-11-28",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "并网",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "全钒液流电池",
+      "构网型储能",
+      "共享储能",
+      "云南"
+    ],
+    "company": "南方电网储能股份有限公司",
+    "title": "云南首个构网型全钒液流储能电站（宝华电站）建成并网",
+    "summary": "南方电网储能股份有限公司投资建设的云南丽江华坪产业园区电池储能电站（宝华储能电站）11月28日建成并首次并网，是云南首个构网型全钒液流电池储能项目，规模100MW/400MWh，按一天一充一放计算年可调节电量约2.6亿度。项目采用共享储能模式，为新能源开发商提供容量租赁及电力市场交易服务，下一步将推进动态调试和并网试验，目标年底前正式投产。",
+    "sourceName": "pv magazine",
+    "sourceUrl": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|南方电网储能-宝华储能电站|云南丽江华坪|100MW400MWh全钒液流|并网",
+    "id": "daily|2026-11-28|中国|宝华储能电站并网",
+    "collectedAt": "2026-12-09T00:35:14Z"
+  },
+  {
+    "date": "2026-12-04",
+    "country": "荷兰",
+    "geo": "欧洲",
+    "category": "同行动态",
+    "eventType": "合作",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "CATL",
+      "虚拟电厂",
+      "欧洲市场"
+    ],
+    "company": "宁德时代(CATL) / Return Group",
+    "title": "宁德时代与荷兰Return集团签署10GWh储能战略合作协议",
+    "summary": "宁德时代12月4日宣布与荷兰储能企业Return Group签署战略合作协议，宁德时代将向其供应10GWh储能系统，双方还将在虚拟灵活性平台、储能资产运营及海外市场拓展方面展开合作。协议未披露具体项目地点、电池技术路线及实施时间表。此次合作延续宁德时代今年在欧洲储能市场的扩张势头，此前已与荷兰Alfen达成5GWh钠电储能合作。",
+    "sourceName": "CnEVPost",
+    "sourceUrl": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "荷兰|宁德时代-ReturnGroup|10GWh储能战略合作|2026年12月4日|合作",
+    "id": "daily|2026-12-04|荷兰|CATL与Return储能合作",
+    "collectedAt": "2026-12-09T00:35:14Z"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "马来西亚",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "PPA",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "亚马逊",
+      "数据中心",
+      "CRESS"
+    ],
+    "company": "Solarvest Holdings / Amazon",
+    "title": "Solarvest与亚马逊签署20年114MW光储PPA",
+    "summary": "马来西亚Solarvest Holdings间接持股51%的子公司Vesfiel Angelim 12月2日在CRESS机制下签署20年购电协议，为森美兰州一座114MWac光伏+储能项目供电，商业运营预计2029年底前达成，买方可两次延长各5年。Solarvest随后在交易所问询后确认，买方为亚马逊旗下Amazon Data Services Malaysia，用于支持其在当地的数据中心用电需求。",
+    "sourceName": "Business Today Malaysia",
+    "sourceUrl": "https://www.businesstoday.com.my/2026/12/04/solarvest-reveals-amazon-as-company-behind-power-purchase-agreement/",
+    "sourceType": "wire",
+    "sourceSheet": "每日更新",
+    "fingerprint": "马来西亚|Solarvest-亚马逊|森美兰114MW光储PPA|20年期|PPA",
+    "id": "daily|2026-12-02|马来西亚|Solarvest亚马逊PPA",
+    "collectedAt": "2026-12-09T00:35:14Z"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "集中式",
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "CIS",
+      "容量投资计划",
+      "招标"
+    ],
+    "company": "澳大利亚联邦政府 / DCCEEW",
+    "title": "澳大利亚CIS第9轮招标揭晓，17个项目获5.4GW可再生能源支持",
+    "summary": "澳大利亚联邦政府12月2日公布容量投资计划（CIS）第9轮招标结果，17个项目合计约5.4GW可再生能源发电及6.5GWh电池储能获得支持，覆盖昆士兰、南澳、塔斯马尼亚和维多利亚州，其中7个为光储一体化混合项目。本轮招标目标为5GW新增容量，并为具原住民股权或收益分享机制的项目预留500MW名额。",
+    "sourceName": "pv-tech",
+    "sourceUrl": "https://www.pv-tech.org/australia-awards-2-66gw-solar-pv-seven-solar-plus-storage-projects-cis-tender-9/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "澳大利亚|CIS第9轮招标|17个项目5.4GW|6.5GWh储能|政策",
+    "id": "daily|2026-12-02|澳大利亚|CIS第9轮招标结果",
+    "collectedAt": "2026-12-09T00:35:14Z"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "欧盟",
+    "geo": "欧洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "交易"
+    ],
+    "tags": [
+      "TEN-E",
+      "电网规划",
+      "拥堵收入"
+    ],
+    "company": "欧盟理事会 / 欧洲议会",
+    "title": "欧盟理事会与欧洲议会就TEN-E电网规划改革达成临时协议",
+    "summary": "欧盟理事会与欧洲议会12月2日就跨欧洲能源网络（TEN-E）法规修订达成临时协议，确定每四年制定一次覆盖电力、氢能和天然气的全欧盟电网规划情景（展望至2050年），并要求电网运营商逐步提高跨境拥堵收入用于缓解瓶颈项目的比例，到2032年升至30%。该协议是继11月18日电网及储能审批许可指令临时协议后“电网法案”的第二部分，仍需理事会和议会正式批准。",
+    "sourceName": "pv-tech",
+    "sourceUrl": "https://www.pv-tech.org/eu-grids-package-eu-agrees-four-year-grid-planning-framework-and-30-congestion-revenue-allocation/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "欧盟|TEN-E电网规划改革|四年规划框架30%拥堵收入|2026年12月2日|政策",
+    "id": "daily|2026-12-02|欧盟|TEN-E电网改革协议",
+    "collectedAt": "2026-12-09T00:35:14Z"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "美国",
+    "geo": "美洲",
+    "category": "同行动态",
+    "eventType": "新品发布",
+    "businessTags": [
+      "储能",
+      "交易"
+    ],
+    "tags": [
+      "三星SDI",
+      "LFP电池",
+      "StarPlus Energy"
+    ],
+    "company": "三星SDI / StarPlus Energy",
+    "title": "三星SDI美国产LFP储能系统首次出货",
+    "summary": "三星SDI12月2日在美国印第安纳州举行仪式，标志其与Stellantis合资的StarPlus Energy工厂生产的LFP储能产品Samsung Battery Box（SBB）2.0正式量产出货，是三星SDI首款美国本土产LFP集成储能系统，采用自10月起投产的273Ah方形电芯。此前11月储能开发商Jupiter Power已与三星SDI签订16GWh、2029年起交付的LFP供应协议，使双方累计订单达约27GWh。",
+    "sourceName": "pv magazine USA",
+    "sourceUrl": "https://pv-magazine-usa.com/2026/12/04/samsung-ships-first-u-s-made-lfp-storage-system/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "美国|三星SDI-StarPlusEnergy|美国产LFP储能系统首发|SBB2.0|新品发布",
+    "id": "daily|2026-12-02|美国|三星SDI美国产LFP首发",
+    "collectedAt": "2026-12-09T00:35:14Z"
   }
 ]
