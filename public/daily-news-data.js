@@ -22,6 +22,27 @@ window.DAILY_NEWS_DATA=[
     "fingerprint": "notion|2f57ba91af61a468b008"
   },
   {
+    "date": "2026-12-07",
+    "country": "全球",
+    "geo": "全球",
+    "category": "市场信息",
+    "eventType": "市场数据",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": "储能 SNE Research 储能电池出货量",
+    "company": "SNE Research",
+    "title": "SNE Research：前三季度全球储能电池出货量779.9GWh同比增73%",
+    "summary": "韩国研究机构SNE Research数据显示，2026年1-9月全球储能锂电池出货量达779.9GWh，较去年同期451.5GWh增长73%；其中非中国市场出货466.8GWh，占比近六成，北美市场增长71%至122.3GWh。户用储能出货量大增152%至97.5GWh，工商业储能增长57%至62.2GWh；LG新能源与三星SDI在北美市场合计份额由13.4%升至20.9%。SNE Research预计2026年全年全球储能电池出货量将达约984GWh，同比增长48%。 解读：数据中心用电需求拉动储能需求加速增长，海外及户用、工商业细分市场增速明显超过中国本土市场，韩系电池企业借北美数据中心需求扩大份额，对中国储能企业出口竞争格局构成一定压力。",
+    "sourceName": "BatteryTech Network",
+    "sourceUrl": "https://battery-tech.net/battery-markets-news/ess-battery-shipments-surge/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "全球|SNE Research|储能电池出货量779.9GWh|同比增73%|市场数据",
+    "id": "daily|2026-12-07|全球|储能电池出货量",
+    "collectedAt": "2026-12-10T00:35:51.000Z"
+  },
+  {
     "date": "2026-12-03",
     "country": "越南",
     "geo": "亚洲",
@@ -43,6 +64,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-12-04T08:50:27.923Z",
     "notionPageId": "42cabced5dee81089f63e1c3d75c7e45",
     "fingerprint": "notion|5fb3ad337e9d34df4b57"
+  },
+  {
+    "date": "2026-12-02",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "市场信息",
+    "eventType": "招标",
+    "businessTags": [
+      "集中式",
+      "储能"
+    ],
+    "tags": "集中式 储能 CIS 容量投资计划 光储一体",
+    "company": "澳大利亚联邦政府/DCCEEW",
+    "title": "澳大利亚CIS第九轮招标落地5.4GW风光及6.5GWh储能",
+    "summary": "澳大利亚联邦政府于12月2日公布容量投资计划（CIS）第九轮招标结果，共选定17个项目，合计约5.4GW风光发电容量，超过5GW招标目标；其中7个为光伏配储混合项目，合计约6.5GWh电池储能，主要分布在昆士兰、南澳、塔斯马尼亚和维多利亚州。最大储能项目为Genex旗下Bulli Creek 1，在昆士兰配套300MW光伏与425MW/1700MWh电池系统。 解读：该轮招标延续澳洲光伏配储“标配化”趋势，多家媒体对光伏与风电占比的统计口径略有差异，但均证实储能规模约6.5GWh，反映联邦容量投资机制对光储混合项目的持续倾斜。",
+    "sourceName": "Energy-Storage.news",
+    "sourceUrl": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids/",
+    "sourceType": "industry",
+    "sourceSheet": "每日更新",
+    "fingerprint": "澳大利亚|CIS第九轮招标|5.4GW风光-6.5GWh储能|17个项目|招标",
+    "id": "daily|2026-12-02|澳大利亚|CIS九轮招标",
+    "collectedAt": "2026-12-10T00:35:51.000Z"
   },
   {
     "date": "2026-12-02",
@@ -132,6 +175,27 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-12-07T10:52:01.557Z",
     "notionPageId": "42eabced5dee81f8bc5efa2948a10dfe",
     "fingerprint": "notion|7e69c4b2118f15fe1c7a"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "交易"
+    ],
+    "tags": "交易 虚拟电厂 电力市场 全国",
+    "company": "国家发展改革委/国家能源局",
+    "title": "两部门印发指引推动虚拟电厂常态化规模化入市交易",
+    "summary": "国家发展改革委办公厅、国家能源局综合司联合印发《虚拟电厂参与电力市场交易工作指引》（发改办能源〔2026〕814号），推动虚拟电厂在公平承担相关费用基础上常态化、规模化参与电力市场。指引共七部分，明确调节能力分级、入市注册流程、结算方式及信息披露要求，规定虚拟电厂参与电能量市场需具备售电公司资质并提交履约保障凭证。截至2026年6月底，全国已建成投运虚拟电厂项目592个，最大调节能力达2042.8万千瓦。 解读：这是国家层面首次为虚拟电厂参与电力市场交易建立统一工作指引，标志着虚拟电厂监管从鼓励培育转向常态化市场化运营，将直接影响聚合商的注册门槛、结算模式及跨省交易空间。",
+    "sourceName": "国家发展改革委",
+    "sourceUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261201_1409184.html",
+    "sourceType": "official",
+    "sourceSheet": "每日更新",
+    "fingerprint": "中国|国家能源局|虚拟电厂交易指引|发改办能源2026年814号|政策",
+    "id": "daily|2026-12-01|中国|虚拟电厂交易指引",
+    "collectedAt": "2026-12-10T00:35:51.000Z"
   },
   {
     "date": "2026-11-30",
