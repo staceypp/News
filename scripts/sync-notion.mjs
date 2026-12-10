@@ -65,7 +65,14 @@ const BUSINESS_TAG_MAP = new Map([
   ["智能微电网", "微电网"],
   ["离网光伏", "微电网"],
   ["电力交易", "电力交易"],
+  ["虚拟电厂", "电力交易"],
+  ["机制电价", "电力交易"],
+  ["PPA", "电力交易"],
+  ["DPPA", "电力交易"],
   ["系统销售", "系统销售"],
+  ["金融", "融资"],
+  ["基金", "融资"],
+  ["资产交易", "融资"],
 ]);
 
 const KNOWN_SUBJECTS = [
@@ -192,7 +199,11 @@ export function mapNotionPage(page, config, collectedAt = new Date().toISOString
   // when 地域=中国 is selected, instead of collapsing every domestic record to one bucket.
   const province = locations.find((item) => item && item !== "全国");
   const country = province ?? config.country ?? oneLine(propertyValue(page, config.countryProperties));
-  const businessTags = [...new Set(rawTags.map((tag) => BUSINESS_TAG_MAP.get(tag)).filter(Boolean))];
+  // Map Notion tags onto the website's segment categories. When none of a row's tags is in
+  // BUSINESS_TAG_MAP (e.g. a newly added Notion option such as 输配电 / 风电 / 荣誉), keep the raw
+  // tags instead of dropping the approved row: an unknown tag must never silently block publishing.
+  const mappedTags = [...new Set(rawTags.map((tag) => BUSINESS_TAG_MAP.get(tag)).filter(Boolean))];
+  const businessTags = mappedTags.length ? mappedTags : [...new Set(rawTags.filter(Boolean))];
   const combined = `${title} ${summary}`;
   const explicitEvent = propertyValue(page, ["事件类型"]);
   const explicitSubject = propertyValue(page, ["主体/企业", "企业", "主体", "发布主体", "机构"]);
