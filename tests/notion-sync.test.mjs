@@ -77,6 +77,35 @@ test("falls back to 中国 as country when no specific province is given", () =>
   assert.equal(result.record.geo, "中国");
 });
 
+test("maps newer Notion tags and keeps unknown tags instead of skipping the row", () => {
+  const base = {
+    "Select": select("批准发布"),
+    "日期": date("2026-12-04"),
+    "大类": select("政策"),
+    "所属省、市、自治区": multiSelect("全国"),
+    "内容摘要": richText("规章明确电网公平开放的监管要求。"),
+    "链接": url("https://example.cn/grid"),
+  };
+  const vpp = mapNotionPage(
+    { id: "vpp", properties: { ...base, "标题（一句话）": title("虚拟电厂正式入市"), "标签": multiSelect("虚拟电厂") } },
+    DATA_SOURCES[0],
+  );
+  assert.deepEqual(vpp.record.businessTags, ["电力交易"]);
+
+  const grid = mapNotionPage(
+    { id: "grid", properties: { ...base, "标题（一句话）": title("电网公平开放监管办法发布"), "标签": multiSelect("输配电") } },
+    DATA_SOURCES[0],
+  );
+  assert.deepEqual(grid.record.businessTags, ["输配电"]);
+  assert.deepEqual(grid.record.tags, ["输配电", "全国"]);
+
+  const untagged = mapNotionPage(
+    { id: "untagged", properties: { ...base, "标题（一句话）": title("无标签条目") } },
+    DATA_SOURCES[0],
+  );
+  assert.match(untagged.skipped, /标签/);
+});
+
 test("skips rows that are not approved or miss publication fields", () => {
   const pending = { id: "pending", properties: { "审核状态": select("待审核") } };
   assert.match(mapNotionPage(pending, DATA_SOURCES[1]).skipped, /不是批准发布/);
