@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-09",
+    "country": "海南",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "投运",
+    "businessTags": [
+      "风电"
+    ],
+    "tags": [
+      "风电",
+      "海南"
+    ],
+    "company": "海南相关企业",
+    "title": "华能建成国内首个海上风光机组级同场融合示范项目",
+    "summary": "华能临高海上风光同场固定式光伏科技示范项目顺利投运，是我国首个按抵御15级台风标准设计的海上风光机组级同场融合示范项目。平台交流侧装机600千瓦，配置960块双面双玻光伏组件，年均发电量约800兆瓦时，主体结构设计使用寿命不低于25年。 解读：海上风光同场融合打开了海上风电场增量开发空间。该项目在台风频发的南海海域、依托现有海上风电场加装固定式光伏平台的工程可行性，为海上光伏规模化开发提供了可复制的技术路径和运维数据支撑。此类海上项目技术门槛显著高于陆上项目，短期内更多得是以央企主导示范项目为主。",
+    "sourceName": "cpnn.com.cn",
+    "sourceUrl": "https://www.cpnn.com.cn/news/xny/202612/t20261209_1932142.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|431abced5dee818a8fbff4f1a51e2037",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "431abced5dee818a8fbff4f1a51e2037",
+    "fingerprint": "notion|a15e1aa6f1ef5a878814"
+  },
+  {
+    "date": "2026-12-09",
+    "country": "新疆",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "投运",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "储能",
+      "新疆"
+    ],
+    "company": "新疆项目主体",
+    "title": "新疆新型储能装机规模突破2500万千瓦，居全国第一",
+    "summary": "12月7日，据国网新疆电力有限公司披露，新疆电网新型储能装机规模已突破2500万千瓦（25GW），年内新增496.4万千瓦（4.96GW），装机规模居全国第一。2026年1-9月新疆电网新型储能充电量107.1亿千瓦时（10.71TWh）、放电量90.0亿千瓦时（9TWh），利用小时数1163小时。目前新疆电网新能源装机达1.84亿千瓦（184GW），占总装机六成以上。 解读：新疆储能装机规模全国第一，反映出大容量储能有效平抑了风光发电的随机性、波动性，大幅提升电网新能源消纳能力。同时，西北地区为支撑高比例新能源并网所需的调节资源建设已进入规模化阶段。",
+    "sourceName": "cpnn.com.cn",
+    "sourceUrl": "https://www.cpnn.com.cn/news/xny/202612/t20261209_1932210.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|431abced5dee81c0a23ec29ab7fe6ace",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "431abced5dee81c0a23ec29ab7fe6ace",
+    "fingerprint": "notion|18c9ec736a93d31fab29"
+  },
+  {
     "date": "2026-12-08",
     "country": "中国",
     "geo": "中国",
@@ -23,6 +73,31 @@
     "collectedAt": "2026-12-09T14:05:05.527Z",
     "notionPageId": "430abced5dee8193b94bc3aa9783540b",
     "fingerprint": "notion|2f57ba91af61a468b008"
+  },
+  {
+    "date": "2026-12-04",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "输配电"
+    ],
+    "tags": [
+      "输配电",
+      "全国"
+    ],
+    "company": "国家发展改革委",
+    "title": "国家发改委颁布首部《电网公平开放监管办法》部门规章，自2027年1月1日起施行",
+    "summary": "国家发展改革委近日颁布《电网公平开放监管办法》（中华人民共和国国家发展和改革委员会令第52号），将于2027年1月1日起施行。适用于电源接入各类电网,也适用于地方电网、增量配电网与省级及以下大电网互联的流程、时限、信息公开与报送。全流程监管覆盖接网申请受理、接入系统方案答复、接网协议签订和并网验收。对符合条件的接网工程,电网企业应在工程投产 2 年内完成回购。未回购或回购不及时的,将受到行政处罚。细化电网企业8种违规情形并设置相应行政处罚。 解读：电网作为承担电能输送与分配的网络型基础设施，属于能源领域典型的自然垄断环节。强化电网公平开放监管，提升电网企业接网服务水平，对增强电力供应保障能力、促进新能源并网消纳、加快构建新型电力系统具有重要意义。对接网工程2年内完成回购的要求，可以减轻发电企业的投资压力。",
+    "sourceName": "ndrc.gov.cn",
+    "sourceUrl": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42eabced5dee81959dd4f175be655ddf",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "42eabced5dee81959dd4f175be655ddf",
+    "fingerprint": "notion|0c4ecffe38cc3d6d0cd2"
   },
   {
     "date": "2026-12-03",
@@ -50,6 +125,31 @@
     "collectedAt": "2026-12-04T08:50:27.923Z",
     "notionPageId": "42cabced5dee81089f63e1c3d75c7e45",
     "fingerprint": "notion|5fb3ad337e9d34df4b57"
+  },
+  {
+    "date": "2026-12-03",
+    "country": "江苏",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "市场动态",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "虚拟电厂",
+      "江苏"
+    ],
+    "company": "天合光能",
+    "title": "天合光能江苏200MW虚拟电厂正式入市，交易电量收益提升20%",
+    "summary": "近日，天合光能虚拟电厂聚合业务在江苏正式启动运营。截至11月底，聚合的分布式电站容量已超过200MW，涵盖超200个机组（含户用光伏6MW、约150个机组），覆盖南京、苏州、常州、南通、盐城、徐州、镇江、连云港、泰州、淮安等江苏主要城市，从注册入市、聚合到交易结算的全链条业务闭环已正式打通，实现交易电量增收20%。 解读：显示出头部组件和系统集成商正加速从单纯硬件销售向“硬件+电力市场化运营服务”模式延伸，为分布式电站资产提供增量收益渠道。",
+    "sourceName": "news.metal.com",
+    "sourceUrl": "https://news.metal.com/newscontent/VEIR6MTRH4Z4JTNBMT74ONBJZNHKDJBA3O4T2OY-smm-pv-flash-trinasolar-home-jiangsu-200mw-virtual-power-plant-enters-market-boosting-revenue-by-20",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42eabced5dee8171a3f7f4e81ffc185b",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "42eabced5dee8171a3f7f4e81ffc185b",
+    "fingerprint": "notion|d9f90155cb76b7d13116"
   },
   {
     "date": "2026-12-02",
@@ -110,7 +210,8 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
-      "储能"
+      "储能",
+      "电力交易"
     ],
     "tags": [
       "储能",
@@ -155,6 +256,82 @@
     "fingerprint": "notion|7e69c4b2118f15fe1c7a"
   },
   {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "融资",
+    "businessTags": [
+      "融资"
+    ],
+    "tags": [
+      "金融",
+      "全国"
+    ],
+    "company": "中国项目主体",
+    "title": "国家开发银行绿色贷款余额突破3.5万亿元",
+    "summary": "截至10月底，国家开发银行绿色贷款余额超过3.5万亿元，绿色贷款在全部信贷资产中的占比进一步提升，重点支持绿色基础设施、清洁能源、生态保护、污染防治等领域，并综合运用可持续发展挂钩贷款、绿色债券等金融工具。 解读：作为国内最大的政策性银行之一，国开行绿色贷款规模的持续扩张反映出政策性金融对清洁能源项目的支持力度维持高位，是新能源项目获取长期、低成本资金的重要渠道。但具体项目能否受益仍取决于国开行的区域和细分领域投向结构。",
+    "sourceName": "cpnn.com.cn",
+    "sourceUrl": "https://www.cpnn.com.cn/news/ydylnyhz/202612/t20261201_1930579.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42babced5dee81ee9ec1c0d689894f2f",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "42babced5dee81ee9ec1c0d689894f2f",
+    "fingerprint": "notion|f3172f986762827d7ba0"
+  },
+  {
+    "date": "2026-12-01",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "市场动态",
+    "businessTags": [
+      "荣誉"
+    ],
+    "tags": [
+      "荣誉",
+      "全国"
+    ],
+    "company": "晶科能源",
+    "title": "晶科能源董事长李仙德荣获诺贝尔可持续发展基金会“杰出技术奖”",
+    "summary": "近日，诺贝尔可持续发展基金会（NST）授予晶科能源董事长李仙德年度“可持续发展杰出技术奖”荣誉。成为全球光伏行业首位、也是目前唯一获此奖项的企业领导者，以表彰其在光伏技术创新、AI与可持续制造融合、推动全球清洁能源转型方面的贡献。 解读：该奖项虽非官方诺贝尔奖，但作为诺贝尔家族背景基金会设立的国际性可持续发展奖项，仍具有一定行业认可度和品牌宣传价值，是晶科能源在ESG形象和国际传播方面的加分项。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s/UpBY7RnLg6xicf8FRvvrJg",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42eabced5dee81259489f88ed939ef4c",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "42eabced5dee81259489f88ed939ef4c",
+    "fingerprint": "notion|6b05d3fc101612c7a6d6"
+  },
+  {
+    "date": "2026-11-30",
+    "country": "印度",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "招标",
+    "businessTags": [
+      "光伏",
+      "风电"
+    ],
+    "tags": [
+      "光伏",
+      "风电"
+    ],
+    "company": "印度项目主体",
+    "title": "印度CEA数据显示：2026-27财年7个月非水电可再生能源发电量同比增长27.5%",
+    "summary": "据印度中央电力局（CEA）数据，2026印度非大型水电可再生能源发电量达2401.2亿度，较上年同期1883.5亿度增长27.49%。其中光伏发电1420.8亿度，同比增长50.51%，占非水电可再生能源发电总量的59.2%；风电发电854.2亿度，同比增长7.92%，占比35.6%；光伏与风电合计占非水电可再生能源发电量近95%。同期大型水电发电量下降13.68%至1067.0亿度，小水电及蔗渣发电量亦有所下滑。 解读：印度光伏发电增速显著快于风电，新增装机仍以光伏为绝对主力。组件采购、EPC及系统集成需求有望持续保持增长。同时光伏快速放量也意味着电网消纳、调峰及间歇性管理压力上升，预计将带动光伏配储需求同步增长。",
+    "sourceName": "now.solar",
+    "sourceUrl": "https://now.solar/2026/11/30/india-renewable-generation-surges-27-5-in-fy27-https-www-mvapulse-com",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|428abced5dee811bb7a8de6947286a4c",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "428abced5dee811bb7a8de6947286a4c",
+    "fingerprint": "notion|bcf55fb7ddfe2034ff46"
+  },
+  {
     "date": "2026-11-30",
     "country": "澳大利亚",
     "geo": "大洋洲",
@@ -162,7 +339,8 @@
     "eventType": "收购",
     "businessTags": [
       "集中式",
-      "储能"
+      "储能",
+      "融资"
     ],
     "tags": [
       "集中式光伏",
@@ -181,6 +359,31 @@
     "collectedAt": "2026-12-02T06:27:07.799Z",
     "notionPageId": "429abced5dee810a80d5c401122bc330",
     "fingerprint": "notion|7d93baba4caa83f141a4"
+  },
+  {
+    "date": "2026-11-30",
+    "country": "青海",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "开发",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "机制电价",
+      "青海"
+    ],
+    "company": "青海项目主体",
+    "title": "青海2027机制电价竞价结果：光伏0.2268元/度、风电0.24元/度，机制电量降超62%",
+    "summary": "国网新能源云公示青海省2027年机制电价竞价结果：光伏机制电价0.2268元/千瓦时，机制电量规模1.05亿度（1个集中式、704个分布式光伏项目入围）；风电机制电价0.24元/千瓦时（即竞价上限），机制电量规模4.35亿度，3个项目入围。机制电量总规模28.59亿度中，光伏使用比例仅5.8%，风电约42%。对比2026年，2027年风光机制电价基本持平，但机制电量规模从14.5亿度降至5.4亿度，降幅超62%。 解读：青海本轮风光机制电价基本持平，实际出清电量明显下降。光伏仅有一个集中式项目入围，出清量偏低可能与符合条件并实际参竞的集中式装机规模较小有关。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s/xTS2COUnkZyPKOGNyMberg",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|429abced5dee8182b3a0c381035ec9a7",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "429abced5dee8182b3a0c381035ec9a7",
+    "fingerprint": "notion|7d430b4c389491beef3b"
   },
   {
     "date": "2026-11-30",
@@ -206,6 +409,31 @@
     "collectedAt": "2026-12-02T06:27:07.799Z",
     "notionPageId": "429abced5dee8190801bc2ebf32fe49e",
     "fingerprint": "notion|e1c7dbb80334598fe87f"
+  },
+  {
+    "date": "2026-11-30",
+    "country": "中国",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "合作",
+    "businessTags": [
+      "融资"
+    ],
+    "tags": [
+      "金融",
+      "全国"
+    ],
+    "company": "天合光能",
+    "title": "天合光能实控人高纪凡向高海纯内部转让5%股份，涉资8.34亿元",
+    "summary": "11月30日，天合光能公告，控股股东、实控人高纪凡的一致行动人江苏盘基投资有限公司拟通过协议转让方式，向高纪凡之女高海纯转让其持有的1.17亿股公司无限售流通股份，占公司总股本5.00%，转让价格7.12元/股，总价款约8.34亿元。公司称此举为高纪凡家庭资产规划需要，属一致行动人内部持股调整，不涉及对外转让及二级市场减持，转让前后高纪凡及其一致行动人合计持股比例不变。受让方高海纯承诺过户后12个月内不减持，价款将在24个月内分期付清。 解读：这笔交易本质是实控人家族内部的股权代际安排，而非控制权变更或市场化减持，短期内不会改变天合光能的治理结构和经营决策，但释放出创始人家族开始系统性推进接班传承安排的信号，值得同业在评估天合光能长期治理稳定性时持续关注。",
+    "sourceName": "cpnn.com.cn",
+    "sourceUrl": "https://www.cpnn.com.cn/news/nyqy/202612/t20261201_1930598.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|42aabced5dee815fb566c68607067d23",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "42aabced5dee815fb566c68607067d23",
+    "fingerprint": "notion|6e727669fa0d4d58bb29"
   },
   {
     "date": "2026-11-29",
@@ -240,7 +468,8 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
-      "户用光伏"
+      "户用光伏",
+      "融资"
     ],
     "tags": [
       "户用光伏",
@@ -337,6 +566,30 @@
   },
   {
     "date": "2026-11-25",
+    "country": "菲律宾",
+    "geo": "亚洲",
+    "category": "同行动态",
+    "eventType": "PPA",
+    "businessTags": [
+      "海上风电"
+    ],
+    "tags": [
+      "海上风电"
+    ],
+    "company": "菲律宾相关企业",
+    "title": "明阳智能与菲律宾PetroGreen联合布局2GW+600MW海上风电项目",
+    "summary": "中国风电整机商明阳智与菲律宾独立电力商PetroGreen Energy旗下子公司Buhawind Energy Northern Luzon(BENLC)于11月6日在中山签署战略合作协议，启动对伊罗戈北省北吕宋2GW海上风电项目的技术、物流与经济可行性联合研究，双方2025年11月已就机型适配性签署谅解备忘录。同日，能源部（DOE）向明阳的项目颁发授权证书(Certificate of Authority)。项目位于内格罗斯西部省 Cauayan 市附近海域，拟采用漂浮式风机。明阳还计划通过 DOE 的绿色能源拍卖计划(GEAP)争取购电协议。 解读：中国风电企业正加速卡位菲律宾海上风电这一新兴赛道，未来可能与光伏形成风光互补、共同参与当地绿电拍卖。但目前两个项目均处于可行性研究和谅解备忘录阶段，商业化落地仍存在较大不确定性。",
+    "sourceName": "offshorewind.biz",
+    "sourceUrl": "https://www.offshorewind.biz/2026/11/25/mingyang-eyes-offshore-wind-projects-in-philippines",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|424abced5dee8135ba8cc18271d99d89",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "424abced5dee8135ba8cc18271d99d89",
+    "fingerprint": "notion|68eb82eb4d28a9e4241a"
+  },
+  {
+    "date": "2026-11-25",
     "country": "西班牙",
     "geo": "欧洲",
     "category": "市场信息",
@@ -360,6 +613,57 @@
     "collectedAt": "2026-11-26T10:19:30.887Z",
     "notionPageId": "424abced5dee8179b628f3d86bb5e855",
     "fingerprint": "notion|4642927ab94716e26919"
+  },
+  {
+    "date": "2026-11-25",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "产品",
+    "businessTags": [
+      "产能"
+    ],
+    "tags": [
+      "产能",
+      "全国"
+    ],
+    "company": "国家能源局",
+    "title": "国家能源局：10月底风光合计装机达20.34亿千瓦，占全国总装机49.2%",
+    "summary": "国家能源局发布1-10月份全国电力统计数据：截至10月底，全国累计发电装机容量41.6亿千瓦(4160GW)，同比增长10.9%；其中太阳能发电装机容量13.3亿千瓦(1330GW)，同比增长16.3%，风电装机容量7.1亿千瓦(710GW)，同比增长20.0%，风光合计装机20.3414亿千瓦(2034.14GW)，占全国总装机49.22%。1-10月全国发电设备平均利用小时数2406小时，同比减少214小时。 解读：风光合计装机占比已逼近总装机的一半，但今年以来新增装机(太阳能新增1.2369亿千瓦、风电新增6811万千瓦)均较去年同期明显下滑，反映新能源全面入市、各省机制电价竞价对新增投资节奏的抑制效应持续显现。后续应更关注各省机制电价竞价结果与现货市场收益水平，而非单纯追求装机规模增长。",
+    "sourceName": "nea.gov.cn",
+    "sourceUrl": "https://www.nea.gov.cn:10443/20261125/155af4f250be4ce99ae523fff16801f0/c.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|424abced5dee81de8233ccafde5fdcea",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "424abced5dee81de8233ccafde5fdcea",
+    "fingerprint": "notion|fb0ef072d3f04dac5204"
+  },
+  {
+    "date": "2026-11-24",
+    "country": "埃及",
+    "geo": "非洲",
+    "category": "同行动态",
+    "eventType": "合作",
+    "businessTags": [
+      "风电",
+      "宏观与国际局势"
+    ],
+    "tags": [
+      "风电",
+      "宏观与国际局势"
+    ],
+    "company": "MEA",
+    "title": "金风科技拟在埃及建设风电设备制造基地，推进技术转让与本地化",
+    "summary": "埃及电力与新能源部长Mahmoud Esmat、投资和对外贸易部长Mohamed Farid与中国金风科技副董事长兼总裁曹志刚率团磋商，探讨金风在埃及设立风电机组电气设备及零部件制造基地，涉及技术转让、提升本地化率，金风同时展示电网友好型（grid-forming）技术方案。 解读：中国风电龙头加速在埃及布局本地化制造，显示埃及正成为中企新能源装备出海北非/中东的重要制造前哨。此前明阳智能已与AMEA Power签署6.5亿美元、500MW埃及风电EPC合同。",
+    "sourceName": "egyptoil-gas.com",
+    "sourceUrl": "https://egyptoil-gas.com/news/goldwind-explores-wind-turbine-component-factory-in-egypt",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|423abced5dee8128a518e20b04db039d",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "423abced5dee8128a518e20b04db039d",
+    "fingerprint": "notion|b0fdbb61ac38c0cb6fce"
   },
   {
     "date": "2026-11-24",
@@ -410,6 +714,31 @@
     "collectedAt": "2026-11-26T10:19:30.887Z",
     "notionPageId": "423abced5dee819d892ceafbaddff671",
     "fingerprint": "notion|1c3015c4d278241bf6d9"
+  },
+  {
+    "date": "2026-11-24",
+    "country": "吉林",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "机制电价",
+      "吉林"
+    ],
+    "company": "吉林政策机构",
+    "title": "吉林启动2027年增量新能源项目机制电价竞价，竞价区间为0.17-0.3266元/kWh",
+    "summary": "吉林省启动2027年吉林省增量新能源项目机制电价竞价工作。年度机制电量总规模93.22亿千瓦时，其中风电82亿千瓦时、光伏11.22亿千瓦时；风电、光伏竞价上限均为为0.3266元/kWh，下限0.17元/kWh，执行期限12年。竞价主体为2025年6月1日至2027年12月31日全容量并网的风电、光伏项目，按风电、光伏两类分别组织竞价出清。 解读：吉林此轮机制电价执行期限长达12年，有助于提升项目长期收益确定性，但竞价上下限区间处于中等偏低水平，叠加申报充足率105%下限和单项目60%电量上限等参数设计，意在既保基本收益又倒逼企业理性报价。",
+    "sourceName": "xxgk.jl.gov.cn",
+    "sourceUrl": "https://xxgk.jl.gov.cn/zcbm/fgw/xxgkmlqy/202611/t20261124_9749417.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|423abced5dee81da9655eac94b94558b",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "423abced5dee81da9655eac94b94558b",
+    "fingerprint": "notion|6d19355bbf63db1fc55f"
   },
   {
     "date": "2026-11-23",
@@ -546,6 +875,7 @@
     "category": "市场信息",
     "eventType": "PPA",
     "businessTags": [
+      "电力交易",
       "集中式",
       "储能"
     ],
@@ -653,7 +983,8 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
-      "微电网"
+      "微电网",
+      "电力交易"
     ],
     "tags": [
       "智能微电网",
@@ -726,6 +1057,31 @@
   },
   {
     "date": "2026-11-18",
+    "country": "海外",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "融资",
+    "businessTags": [
+      "产能"
+    ],
+    "tags": [
+      "产能",
+      "海外"
+    ],
+    "company": "海外相关企业",
+    "title": "运达能源签约哥斯达黎加TILAWA风电项目，为中国风机品牌首次进入该国市场",
+    "summary": "运达能源科技集团与TILAWA在杭州签署哥斯达黎加TILAWA风电项目风机供货协议，是中国品牌风机首次进入哥斯达黎加市场。该项目是当地电力改革后首个按新规获批的私营大型风电项目，直接接入国家电网，突破20MW单体容量限制，是目前哥斯达黎加规划容量最大的私人风电项目。运达为项目定制WD140-4500IW机组，搭载68米叶片，并取得IECRE型式认证与UL可融资性报告支持项目融资落地。 解读：此单标志着中国风电整机商在中美洲这一对电源稳定性要求极高的市场实现从0到1的突破，且竞争维度已从单纯的价格优势延伸到风况定制化技术与国际可融资性（IECRE认证、UL报告）的双重壁垒，为后续承接洪都拉斯、尼加拉瓜等周边市场订单打开空间。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s/IHm3ult9bW_06LPbjQ4xgA",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|41fabced5dee811ca797f9c20a296358",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "41fabced5dee811ca797f9c20a296358",
+    "fingerprint": "notion|6e1ab3c131e01e44fa07"
+  },
+  {
+    "date": "2026-11-18",
     "country": "越南",
     "geo": "亚洲",
     "category": "市场信息",
@@ -787,7 +1143,8 @@
     "category": "市场信息",
     "eventType": "融资",
     "businessTags": [
-      "储能"
+      "储能",
+      "融资"
     ],
     "tags": [
       "储能",
@@ -941,11 +1298,36 @@
   },
   {
     "date": "2026-11-16",
+    "country": "日本",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "产能",
+    "businessTags": [
+      "海上风电"
+    ],
+    "tags": [
+      "海上风电"
+    ],
+    "company": "日本项目主体",
+    "title": "日本秋田315MW海上风电场首批单桩基础、塔筒交付",
+    "summary": "日本秋田县外海的Oga-Katagami-Akita海上风电项目(装机315MW)首批单桩基础已于9月交付，首批风机塔筒已于10月29日运抵现场，海上施工计划于2027年春季启动。单桩基础由JFE工程公司在其笠冈工厂制造，是日本首个国产单桩基础用于海上风电项目。该项目将安装21台维斯塔斯V236-15MW机型风机，由DEME合资企业负责安装，预计2028年年中实现商业运营。 解读：该项目标志着日本海上风电产业链本土化制造能力（单桩基础国产化）取得阶段性突破，有助于降低对进口部件的依赖并培育本土海事工程能力。",
+    "sourceName": "offshorewind.biz",
+    "sourceUrl": "https://www.offshorewind.biz/2026/11/16/first-monopiles-turbine-towers-delivered-for-315-mw-japanese-offshore-wind-farm-ahead-of-2027-construction",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|41babced5dee8137b99cc4d47ac81d56",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "41babced5dee8137b99cc4d47ac81d56",
+    "fingerprint": "notion|600a6844f07aaf73065a"
+  },
+  {
+    "date": "2026-11-16",
     "country": "菲律宾,多国/区域",
     "geo": "全球",
     "category": "市场信息",
     "eventType": "融资",
     "businessTags": [
+      "融资",
       "储能"
     ],
     "tags": [
@@ -989,6 +1371,54 @@
     "collectedAt": "2026-11-16T08:53:57.498Z",
     "notionPageId": "41aabced5dee8180b020dc04ec758be7",
     "fingerprint": "notion|1f139496551e920e36fb"
+  },
+  {
+    "date": "2026-11-15",
+    "country": "德国,美国",
+    "geo": "全球",
+    "category": "同行动态",
+    "eventType": "融资",
+    "businessTags": [
+      "光伏"
+    ],
+    "tags": [
+      "光伏"
+    ],
+    "company": "德国,美国相关企业",
+    "title": "德国Singulus与SpaceX签约供应HJT光伏电池产线,用于卫星制造",
+    "summary": "德国设备厂商Singulus Technologies已与SpaceX签署合同，将为SpaceX位于美国得克萨斯州巴斯特罗普(Bastrop)的工厂建设一条完整的异质结(HJT)光伏电池交钥匙产线，用于生产其“Starmind”卫星所需的太阳能电池。合作于2026年3月启动，SpaceX已在2026年3月和10月两次通过次级担保贷款方式为该合作提供资金。产能预计超过100GW规模，首条产线预计2027年上半年交付。 解读：这一合作显示光伏电池制造设备正从传统地面电站市场向卫星及航天应用延伸，反映出HJT技术凭借轻量化、高抗辐射特性正开辟新的应用场景。",
+    "sourceName": "now.solar",
+    "sourceUrl": "https://now.solar/2026/11/15/singulus-technologies-to-supply-hjt-solar-cell-line-to-spacex-power-peak-digest",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|41aabced5dee81e282bad436e84670b4",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "41aabced5dee81e282bad436e84670b4",
+    "fingerprint": "notion|bdad20628de75aeb57ea"
+  },
+  {
+    "date": "2026-11-13",
+    "country": "阿曼",
+    "geo": "全球",
+    "category": "同行动态",
+    "eventType": "招标",
+    "businessTags": [
+      "宏观与国际局势"
+    ],
+    "tags": [
+      "宏观与国际局势"
+    ],
+    "company": "阿曼相关企业",
+    "title": "钧达股份（Drinda）取消阿曼5GW TOPCon电池生产基地项目",
+    "summary": "中国光伏电池厂商钧达股份宣布取消其在阿曼索哈尔自由区规划的10GW分两期（单期5GW）TOPCon电池生产基地项目，该项目此前已与阿曼投资署签署初步投资协议，规划总投资约2.8亿美元。公司董事会于11月12日确认取消决定，原计划用于阿曼项目的 H 股募集资金余额为 9.63 亿港元，拟变更用途为：光伏电池产品研发、技术升级及产线改造，原材料战略性采购，以及补充流动资金。 解读：取消原因主要为国际贸易摩擦、关税政策调整、中东地缘政治不确定性上升、阿曼本地光伏材料供应链发展滞后，以及中国拟出台的光伏技术与设备出口管制新规带来的不确定性。该案例是近期中国光伏企业海外产能扩张计划遇阻的又一例证，表明在当前贸易摩擦及出口管制预期上升的环境下，新兴产能布局地的投资态度趋于谨慎。",
+    "sourceName": "file.finance.sina.com.cn",
+    "sourceUrl": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-11/2026-11-13/12702927.PDF",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|419abced5dee810bacfde5d15b9aff13",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "419abced5dee810bacfde5d15b9aff13",
+    "fingerprint": "notion|cfb890c69049e5b53066"
   },
   {
     "date": "2026-11-13",
@@ -1052,7 +1482,8 @@
     "category": "市场信息",
     "eventType": "合作",
     "businessTags": [
-      "集中式"
+      "集中式",
+      "融资"
     ],
     "tags": [
       "集中式光伏",
@@ -1256,7 +1687,8 @@
     "category": "同行动态",
     "eventType": "PPA",
     "businessTags": [
-      "集中式"
+      "集中式",
+      "电力交易"
     ],
     "tags": [
       "集中式光伏",
@@ -1376,6 +1808,32 @@
     "fingerprint": "notion|c9358488ac2bb088a36f"
   },
   {
+    "date": "2026-11-04",
+    "country": "海外",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "融资",
+    "businessTags": [
+      "融资"
+    ],
+    "tags": [
+      "产能",
+      "金融",
+      "海外"
+    ],
+    "company": "晶科",
+    "title": "晶科科技5000万欧元绿色贷款落地，加码意大利光伏储能开发",
+    "summary": "晶科科技境外子公司晶科电力（香港）在香港举行5000万欧元（人民币3.67亿元）绿色贷款融资签约仪式，由三井住友银行（SMBC）、意大利联合圣保罗银行（Intesa Sanpaolo）牵头并担任簿记行，意大利出口信用保险公司（SACE）为该笔融资提供绿色金融担保。资金将用于在意大利开发6个光伏电站、农光互补电站项目及配套电池储能系统建设，相关项目组合总投资约1.267亿欧元（人民币9.31亿元）。 解读：这是晶科科技深化国际化战略、以绿色金融工具支持海外资产扩张的又一案例。引入出口信用保险担保以降低融资成本，也为同业探索低成本海外项目融资提供了可参考样本。不过项目在意大利当地的审批进度、电网接入条件及电价政策，仍是后续项目能否按期落地的关键变量。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s/x_C1_Y87GJ-ksbox1YvomQ",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|417abced5dee81b69486f967aec58e63",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "417abced5dee81b69486f967aec58e63",
+    "fingerprint": "notion|8f1fbe5809016f40af92"
+  },
+  {
     "date": "2026-11-03",
     "country": "德国",
     "geo": "欧洲",
@@ -1435,7 +1893,8 @@
     "businessTags": [
       "集中式",
       "储能",
-      "AIDC"
+      "AIDC",
+      "电力交易"
     ],
     "tags": [
       "集中式光伏",
@@ -1506,6 +1965,31 @@
     "collectedAt": "2026-11-02T13:32:53.123Z",
     "notionPageId": "40cabced5dee81d696cdc523269fed95",
     "fingerprint": "notion|ef2f72d04ffcfe94c144"
+  },
+  {
+    "date": "2026-11-02",
+    "country": "印尼",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "产能",
+    "businessTags": [
+      "产能"
+    ],
+    "tags": [
+      "产能",
+      "印尼"
+    ],
+    "company": "印尼相关企业",
+    "title": "英发睿能印尼7.5GW TOPCon电池工厂亮相，拟面向东南亚和中东供货",
+    "summary": "中国光伏电池制造商英发睿能通过子公司BCI在印尼布局年产 7.5 GW 的N型TOPCon电池片制造基地，既服务印尼本土光伏供应链及 TKDN 本地化需求，也面向东南亚、中东等海外市场。 解读：英发睿能在天长、宜宾、绵阳和印尼的四个生产基地合计有效产能51.5GW，其中N型TOPCon产能45.5GW。当地要求光伏项目中货物与服务合并计算的本地成分比例（TKDN）至少达到20%，依据来源为印尼能源与矿产资源部第191.K/EK.01/MEM.E/2024号决定。",
+    "sourceName": "prnewswire.com",
+    "sourceUrl": "https://www.prnewswire.com/apac/news-releases/yingfa-boosts-indonesia-manufacturing-with-7-5-gw-solar-cell-capacity-local-supply-chain-and-tkdn-alignment-302926083.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|40dabced5dee8118acd7fe05bc17d928",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "40dabced5dee8118acd7fe05bc17d928",
+    "fingerprint": "notion|814d0a9af2fc7cf2ed1c"
   },
   {
     "date": "2026-11-02",
@@ -1727,6 +2211,7 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
+      "电力交易",
       "集中式",
       "分布式"
     ],
@@ -1862,6 +2347,56 @@
     "fingerprint": "notion|6b31dc84294584a41fb5"
   },
   {
+    "date": "2026-10-28",
+    "country": "青海",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "机制电价",
+      "青海"
+    ],
+    "company": "青海政策机构",
+    "title": "青海2027年新能源增量项目机制电价竞价，光伏竞价下限仅0.15元/度",
+    "summary": "青海省发改委公布《关于组织2027年新能源增量项目开展机制电价竞价工作有关事项的通知》，竞价范围为2025年6月1日至2027年12月31日全容量投产且未纳入过机制电价的新能源项目；机制电量总规模28.59亿千瓦时（风电14.51亿千瓦时、光伏14.08亿千瓦时）；光伏竞价上下限0.15-0.2277元/千瓦时，风电0.18-0.24元/千瓦时；执行期限12年；其中，风电、光伏年度发电利用小时数分别为1462h、1186h；风电、光伏机制电量比例上限分别为60%、80%。 解读：青海光伏竞价下限低至0.15元/千瓦时，在目前已披露的2027年竞价省份中价格区间较低。算电协同、绿电直连项目消纳方的用电价格较竞价下限电价有一定优势，西北大基地项目经济性高度依赖低造价、配储及外送。12年的执行期限略长于湖南等省份的10年，部分对冲了价格下行对项目收益的影响。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s/jjK7thi3qu6_iEFLRDzHpA",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|408abced5dee817788a7f6134d56886c",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "408abced5dee817788a7f6134d56886c",
+    "fingerprint": "notion|15bff674c94e860ffe72"
+  },
+  {
+    "date": "2026-10-28",
+    "country": "浙江",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "机制电价",
+      "浙江"
+    ],
+    "company": "浙江政策机构",
+    "title": "浙江公布2026年机制电价第2次竞价公告，总量133.25亿度，竞价区间0.242-0.393元/千瓦时",
+    "summary": "国网新能源云发布《2026年浙江省新能源机制电价第2次竞价组织公告》，竞价主体涵盖统调集中式、非统调集中式及分布式新能源项目（绿电直连项目不参与）；光伏、风电分别出清；申报价格上限393元/兆瓦时、下限242元/兆瓦时；机制电量总规模133.25万兆瓦时（光伏130.70万兆瓦时、风电2.55万兆瓦时）；中标项目执行期限12年；利用小时数风电2000h、光伏1100h。 解读：本次竞价区间为东部省份中保障力度较高的方案，光伏规模占绝对主体，有利于工商业分布式及集中式光伏项目锁定收益。这一比例反映本轮机制电量安排，不足以据此判断浙江新增风光装机结构。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s/NjMNYsNhH99FCYrMKUPSng",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|408abced5dee81988925dca35db39208",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "408abced5dee81988925dca35db39208",
+    "fingerprint": "notion|bed38b4b0a4dadabcfa6"
+  },
+  {
     "date": "2026-10-27",
     "country": "湖北",
     "geo": "中国",
@@ -1885,6 +2420,31 @@
     "collectedAt": "2026-10-29T20:47:26.897Z",
     "notionPageId": "407abced5dee81d0929bcbd3781b0784",
     "fingerprint": "notion|c74c91d24d175642d02a"
+  },
+  {
+    "date": "2026-10-27",
+    "country": "广西",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "机制电价",
+      "广西"
+    ],
+    "company": "广西政策机构",
+    "title": "广西2027年新能源增量项目机制电价竞价，总量104.2亿度",
+    "summary": "广西电力交易中心发布《2027年广西新能源增量项目机制电价竞价公告》及配套模拟交易通知，竞价主体为2025年6月1日至2027年12月31日全容量并网且未纳入机制电价的风电、光伏项目；竞价电量规模104.2亿千瓦时（风电90.2亿千瓦时、光伏14亿千瓦时），充足率下限120%；申报价格区间0.15-0.36元/千瓦时；风电、光伏年度发电利用小时数分别为1811h、936h。 解读：广西此次竞价电量以风电为主（占比超86%），与当地风能资源相对突出的禀赋相符。竞价申报时间安排在公告发布3天后，节奏较紧，对参与企业的申报准备能力提出了较高要求。",
+    "sourceName": "news.mysteel.com",
+    "sourceUrl": "https://news.mysteel.com/a/26102814/9A545F62940E2FCB.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|408abced5dee810991c9fc84bfb67fd6",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "408abced5dee810991c9fc84bfb67fd6",
+    "fingerprint": "notion|3c9f9e6237ced1f0b57e"
   },
   {
     "date": "2026-10-27",
@@ -2114,6 +2674,7 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
+      "电力交易",
       "集中式",
       "分布式",
       "绿电直连"
@@ -2294,6 +2855,30 @@
     "fingerprint": "notion|1c5f40b7014fa105e1cf"
   },
   {
+    "date": "2026-10-19",
+    "country": "意大利",
+    "geo": "欧洲",
+    "category": "同行动态",
+    "eventType": "PPA",
+    "businessTags": [
+      "风电"
+    ],
+    "tags": [
+      "风电"
+    ],
+    "company": "意大利相关企业",
+    "title": "SSE意大利首个风电场正式投运，电量售予微软",
+    "summary": "SSE位于意大利普利亚大区的首个意大利可再生能源资产Castel Favorito和Masseria la Cattiva风电场（装机17.3MW，5台机组）已开始向当地电网输电。SSE与微软于2024年签署长期企业购电协议，项目发电将支持微软的减碳战略。项目于2025年初开工，建设高峰期支持约70个就业岗位。目前SSE在南欧的陆上风电运营容量已达109MW，西班牙和意大利另有3个在建项目，合计55MW。 解读：该项目体现科技巨头持续通过长期企业PPA锁定可再生能源电量以实现自身碳中和目标，也反映欧洲电力公司加速向意大利等新兴陆上风电市场扩张。",
+    "sourceName": "renews.biz",
+    "sourceUrl": "https://www.renews.biz/onshore-wind/sse-starts-operations-at-first-italian-wind-farm",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|3ffabced5dee815794e3e262f9f057da",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "3ffabced5dee815794e3e262f9f057da",
+    "fingerprint": "notion|db8013995c16d3b1bcc0"
+  },
+  {
     "date": "2026-10-17",
     "country": "澳大利亚",
     "geo": "大洋洲",
@@ -2426,7 +3011,8 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
-      "集中式"
+      "集中式",
+      "电力交易"
     ],
     "tags": [
       "集中式",
@@ -2452,7 +3038,8 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
-      "绿电直连"
+      "绿电直连",
+      "电力交易"
     ],
     "tags": [
       "绿电直连",
@@ -2919,7 +3506,8 @@
     "category": "市场信息",
     "eventType": "政策",
     "businessTags": [
-      "分布式"
+      "分布式",
+      "电力交易"
     ],
     "tags": [
       "分布式",
@@ -3518,6 +4106,7 @@
     "category": "同行动态",
     "eventType": "PPA",
     "businessTags": [
+      "电力交易",
       "储能"
     ],
     "tags": [
@@ -4028,6 +4617,7 @@
     "businessTags": [
       "集中式",
       "储能",
+      "电力交易",
       "分布式"
     ],
     "tags": [
@@ -4315,7 +4905,8 @@
     "businessTags": [
       "集中式",
       "储能",
-      "微电网"
+      "微电网",
+      "电力交易"
     ],
     "tags": [
       "集中式光伏",
@@ -4444,7 +5035,8 @@
     "category": "同行动态",
     "eventType": "PPA",
     "businessTags": [
-      "分布式"
+      "分布式",
+      "电力交易"
     ],
     "tags": [
       "工商业光伏",
@@ -4490,12 +5082,37 @@
   },
   {
     "date": "2026-09-11",
+    "country": "德国",
+    "geo": "欧洲",
+    "category": "市场信息",
+    "eventType": "融资",
+    "businessTags": [
+      "海上风电"
+    ],
+    "tags": [
+      "海上风电"
+    ],
+    "company": "德国项目主体",
+    "title": "Skyborn旗下976.5兆瓦Gennaker海上风电项目完成超30亿欧元融资关闭",
+    "summary": "德国可再生能源开发商Skyborn Renewables宣布其位于德国梅克伦堡-前波美拉尼亚州附近波罗的海海域、装机976.5兆瓦（63台西门子歌美飒15.5兆瓦机组）的Gennaker海上风电项目完成融资关闭，由16家商业银行组成的银团及欧洲投资银行提供超过30亿欧元资金，慕尼黑市政公用事业公司Stadtwerke München作为战略股权合作伙伴参与。项目预计年发电量约38亿千瓦时，2027年夏末开始安装风机，2028年年中投运，是德国首个依据\"领海条例\"获批、通过《联邦污染防治法》取得电网接入许可的海上风电项目。 解读：说明\"地方公用事业公司参股+银团融资+开发性金融机构增信\"的组合融资模式，仍是当前欧洲大型可再生能源项目落地的主流路径，值得海外光伏储能项目开发在融资结构设计上借鉴。",
+    "sourceName": "offshorewind.biz",
+    "sourceUrl": "https://www.offshorewind.biz/2026/09/11/gennaker-offshore-wind-farm-reaches-financial-close",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|3daabced5dee81689347c1bad60db361",
+    "collectedAt": "2026-12-10T09:53:41.244Z",
+    "notionPageId": "3daabced5dee81689347c1bad60db361",
+    "fingerprint": "notion|5611b38334749589d98c"
+  },
+  {
+    "date": "2026-09-11",
     "country": "美国",
     "geo": "美洲",
     "category": "同行动态",
     "eventType": "PPA",
     "businessTags": [
-      "集中式"
+      "集中式",
+      "电力交易"
     ],
     "tags": [
       "集中式光伏",
