@@ -1,5 +1,49 @@
 window.DAILY_NEWS_DATA=[
   {
+    "date": "2026-12-10",
+    "country": "广东",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "算电协同"
+    ],
+    "tags": "算电协同 算电协同 广东",
+    "company": "广东政策机构",
+    "title": "广东省印发《广东省能源发展“十五五”规划》，明确2030年非化石能源占比35%左右",
+    "summary": "广东省发改委、省能源局联合印发《广东省能源发展“十五五”规划》（粤发改能源〔2026〕389号），提出到2030年非化石能源消费比重达到35%左右，能源综合生产能力达到1.7亿吨标准煤，新能源产业集群营业收入达到1.58万亿元，全面建成“中长期+现货+辅助服务”电力市场交易体系。规划明确促进算力与能源融合发展，鼓励数据中心与可再生能源发电、核电企业签订长期购售电协议，支持数据中心认购绿证、探索绿电直连；到2030年全省虚拟电厂调节能力达到500万千瓦（5GW）以上；并提出深化电力现货市场建设、健全机制电价政策等改革举措。 解读：作为广东“十五五”能源纲领性文件，规划将算力与能源融合单列为重点任务，这对企业在广东布局AIDC项目具有直接政策指引意义。规划同时释放了虚拟电厂、源网荷储一体化等需求侧资源的扩容信号，以及配电网承载力提升、分布式光伏“应装尽装”等部署，为分布式与绿电直连业务打开空间。但规划也强调煤电“兜底”与容量补偿机制建设，显示电力市场化改革将更注重系统成本分摊，新能源项目需更主动适应“报量报价”参与现货市场的要求。",
+    "sourceName": "drc.gd.gov.cn",
+    "sourceUrl": "https://drc.gd.gov.cn/ywtz/content/post_4992112.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|432abced5dee8186939dd4bd052ae16a",
+    "collectedAt": "2026-12-12T02:03:47.411Z",
+    "notionPageId": "432abced5dee8186939dd4bd052ae16a",
+    "fingerprint": "notion|c45a600bc74dfa28c47b"
+  },
+  {
+    "date": "2026-12-10",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": "集中式 集中式 全国",
+    "company": "中国政策机构",
+    "title": "自然资源部印发海域分层立体利用新规，明确海上光伏应分层设权",
+    "summary": "自然资源部印发《进一步推进海域分层立体利用的通知》，明确除填海造地外，新设立和续期的海上风电、海上光伏、海底电缆管道等用海活动原则上应进行分层立体设权，允许“一海多用”。通知从分类确权、规划引领、海域使用论证、用海审批登记、海域使用金征收、不动产登记及用海监管等七方面作出系统规定，明确分层立体设权的每个项目按“一物一权、一证一缴”方式独立征收海域使用金，不得违规减免。依托国土空间规划“一张图”，实施统一的国土空间用途管制和规划许可。通知自印发之日起施行，有效期5年，《自然资源部关于探索推进海域立体分层设权工作的通知》（自然资规〔2023〕8号）同时废止。 解读：分层立体设权制度为海上光伏与海上风电、养殖、海缆管道等多种用海活动在同一海域内共存提供了明确的确权依据，有助于解决此前海域资源紧张、用海活动相互制约的问题，可提升单位海域空间的综合利用效率、加快海上光伏项目的用海审批进度。但同时也明确同一海域内分层设权的每个项目须独立缴纳海域使用金，意味着“一海多用”在提升空间利用效率的同时并不会降低企业的海域使用金负担。",
+    "sourceName": "ghhzrzyj.sxjz.gov.cn",
+    "sourceUrl": "https://ghhzrzyj.sxjz.gov.cn/xxgk/xxgkml/ywgzdt/ywxx3gtj/content_211691",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|432abced5dee81af99d6c725a4ec3190",
+    "collectedAt": "2026-12-12T02:03:47.411Z",
+    "notionPageId": "432abced5dee81af99d6c725a4ec3190",
+    "fingerprint": "notion|9265a3c2c11ad79c8af3"
+  },
+  {
     "date": "2026-12-09",
     "country": "海南",
     "geo": "中国",
@@ -44,6 +88,28 @@ window.DAILY_NEWS_DATA=[
     "fingerprint": "notion|18c9ec736a93d31fab29"
   },
   {
+    "date": "2026-12-09",
+    "country": "伊拉克",
+    "geo": "全球",
+    "category": "市场信息",
+    "eventType": "招标",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": "集中式 集中式光伏 风电 招投标",
+    "company": "伊拉克项目主体",
+    "title": "伊拉克Diyala省筹备50平方公里土地，拟开发1.8GW风光项目",
+    "summary": "伊拉克Diyala省已在Mandali筹备约50平方公里土地，用于开发总规模1800MW新能源项目，其中光伏1200MW、风电600MW；省方同时计划在Al-Khalis、Jalawla和Khanaqin等地筹备更多土地。目前已有中国企业提交开发方案，但部分未达到省方技术标准要求。 解读：伊拉克电力缺口持续扩大，地方政府正积极引入外资开发大型地面电站。但当地招标流程、信用环境及地缘政治风险仍较高，建议企业保持关注而非急于重资产参与。",
+    "sourceName": "solarquarter.com",
+    "sourceUrl": "https://solarquarter.com/2026/12/09/iraq-prepares-50-sq-km-land-for-1800-mw-solar-and-wind-projects-in-diyala",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|433abced5dee811fb3cad0557f4a0dde",
+    "collectedAt": "2026-12-12T02:03:47.411Z",
+    "notionPageId": "433abced5dee811fb3cad0557f4a0dde",
+    "fingerprint": "notion|2cb90b65584775be1ff8"
+  },
+  {
     "date": "2026-12-08",
     "country": "中国",
     "geo": "中国",
@@ -64,6 +130,28 @@ window.DAILY_NEWS_DATA=[
     "collectedAt": "2026-12-09T14:05:05.527Z",
     "notionPageId": "430abced5dee8193b94bc3aa9783540b",
     "fingerprint": "notion|2f57ba91af61a468b008"
+  },
+  {
+    "date": "2026-12-07",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": "储能 储能 全国",
+    "company": "国家能源局",
+    "title": "国家能源局就修订《新型储能项目管理规范》公开征求意见",
+    "summary": "国家能源局发布《新型储能项目管理规范（征求意见稿）》共6章34条，拟修订2021年暂行规范。一是总则。明确适用范围除抽水蓄能外，为电力系统提供服务的储能项目。二是规划管理。国家明确分省规模，鼓励各省建立项目库。实行清单制管理的电网侧独立新型储能纳入年度建设计划。三是备案与并网。备案须分别列明交流侧额定充、放电功率和能量，并网时交流侧功率和容量不得超过备案值。各省可从严管理投资主体变更及建设内容调整。四是备案清理。备案后两年内未开工或未办理任何其他手续的，项目单位应在线说明，放弃建设的应撤回备案。既未说明也未撤回、经提醒仍未处理的，备案机关移除公示信息，备案证明自动失效，电网接入意见同步作废。五是送出工程。场内集电线路和升压站（开关站）由项目单位投资建设，场外送出工程原则上由电网企业投资建设。电网建设确有困难或时序不匹配时，项目单位可经充分论证后自愿建设，回购须双方协商同意。六是运行与交易。强化全过程安全责任和电站性能核查，完善中长期、现货及辅助服务市场规则，鼓励各地因地制宜推动配建储能独立参与交易。 解读：若按征求意见稿实施，独立储能项目投决前应重点核实接网可行性、备案有效性和送出成本。若需自建场外送出工程，投决前应明确回购范围、定价和付款时间。征求意见稿未承诺最低调用次数或保底收益，建议按当地准入、调度和结算规则测算。",
+    "sourceName": "nea.gov.cn",
+    "sourceUrl": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|2b5abced5dee83f0b2f501d3cc426b1a",
+    "collectedAt": "2026-12-12T02:03:47.411Z",
+    "notionPageId": "2b5abced5dee83f0b2f501d3cc426b1a",
+    "fingerprint": "notion|d0c4671513cd0f9d9597"
   },
   {
     "date": "2026-12-04",
