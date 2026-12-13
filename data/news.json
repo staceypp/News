@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-11",
+    "country": "乌拉圭",
+    "geo": "全球",
+    "category": "市场信息",
+    "eventType": "融资",
+    "businessTags": [
+      "集中式",
+      "融资"
+    ],
+    "tags": [
+      "集中式光伏",
+      "金融"
+    ],
+    "company": "乌拉圭项目主体",
+    "title": "乌拉圭国家电力公司UTE发债3000万美元融资建设Fray Bentos 30MW光伏电站",
+    "summary": "乌拉圭国家电力公司(UTE)宣布通过发行可转让债券方式，为位于里奥内格罗省M'Bopicuá、毗邻Fray Bentos市的30兆瓦光伏电站融资3000万美元，项目将安装48300块光伏组件，占地约60公顷，预计创造约130个就业岗位。散户投资者最低投资 500 美元即可参与，固定年利率为 5.25%。债券由乌拉圭东岸共和国银行(BROU)、蒙得维的亚证券交易所、Scotiabank、Heritage、Itaú、Santander、BBVA 及各证券经纪公司发行。乌拉圭电子证券交易所(BEVSA)将汇总认购申请。 解读：该项目是乌拉圭任期内新增500兆瓦光伏计划的组成部分，采用面向公众的小额债券融资模式，显示当地小型地面电站仍以公用事业自建加社会化融资为主，尚未完全走向独立开发商主导模式。乌拉圭电网体量小、单体项目规模有限，多为30-65兆瓦，属于补充性市场，但其证券化融资经验可供参考。",
+    "sourceName": "pv-magazine.com",
+    "sourceUrl": "https://www.pv-magazine.com/2026/12/11/uruguays-ute-raises-30-million-for-30-mw-solar-project",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|435abced5dee8190ac87c7f6fe11e8da",
+    "collectedAt": "2026-12-13T15:22:13.768Z",
+    "notionPageId": "435abced5dee8190ac87c7f6fe11e8da",
+    "fingerprint": "notion|b86117182b16eacfe62a"
+  },
+  {
+    "date": "2026-12-11",
+    "country": "日本",
+    "geo": "亚洲",
+    "category": "同行动态",
+    "eventType": "投运",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "储能",
+      "电池"
+    ],
+    "company": "日本相关企业",
+    "title": "Saft与日本RSAA签署200MWh储能供货及20年运维协议",
+    "summary": "法国道达尔能源旗下电池制造商Saft与专注储能市场的日本投资资产管理公司RS Asset Advisors(RSAA)签署协议，将为其在东京电力(TEPCO)供电区域内的两个50兆瓦/100兆瓦时(2小时时长)特高压并网储能项目供应储能系统，合计100兆瓦/200兆瓦时。双方同时签署为期20年的长期服务协议(LTSA)，由Saft负责系统运维。交付预计于2027年底，这两个项目是 RSAA 在日本推进的 3GWh 项目储备中的首批项目。 解读：日本储能市场正吸引具备强运维能力的国际储能厂商以设备加长期服务捆绑模式切入。企业在日本及亚太地区的光伏系统销售若叠加储能配套方案，需关注此类长期服务协议对客户粘性的提升作用，未来可借鉴“产品+长期运维”捆绑模式增强储能系统在海外市场的竞争力。",
+    "sourceName": "energy-storage.news",
+    "sourceUrl": "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|435abced5dee81e294a9ce2778cc31b2",
+    "collectedAt": "2026-12-13T15:22:13.768Z",
+    "notionPageId": "435abced5dee81e294a9ce2778cc31b2",
+    "fingerprint": "notion|129952bda431085a8bc0"
+  },
+  {
     "date": "2026-12-10",
     "country": "广东",
     "geo": "中国",
@@ -48,6 +99,60 @@
     "collectedAt": "2026-12-12T02:03:47.411Z",
     "notionPageId": "432abced5dee81af99d6c725a4ec3190",
     "fingerprint": "notion|9265a3c2c11ad79c8af3"
+  },
+  {
+    "date": "2026-12-10",
+    "country": "澳大利亚",
+    "geo": "大洋洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "分布式",
+      "户用光伏",
+      "储能"
+    ],
+    "tags": [
+      "分布式光伏",
+      "户用光伏",
+      "储能"
+    ],
+    "company": "澳大利亚政策机构",
+    "title": "澳大利亚联邦与各州同意制定阳台光伏及家庭储能全国统一框架",
+    "summary": "2026年12月10日，澳大利亚联邦及各州能源部长在霍巴特召开会议,同意尽快制定支持阳台光伏(plug-in solar，即插即用式光伏)及家庭储能推广的全国统一标准框架。联邦政府计划于2027年初向澳大利亚标准协会(Standards Australia)提交相关提案，行业组织Solar Citizens认为规则有望于2027年7月1日前完成合法化。同日，联邦政府宣布家庭储能返利计划将缩短期限、收紧条件并聚焦小型电池，以节省32亿澳元（人民币约140亿元）支出。 解读：澳大利亚阳台光伏全国标准框架若2027年中落地，有望催生户用光伏新细分市场，但同时联邦家庭电池返利大幅收紧、聚焦小型系统，反映澳大利亚户用侧政策正从普惠补贴转向精准调控。企业在澳户用光伏与储能业务需关注两项政策的叠加影响。",
+    "sourceName": "reneweconomy.com.au",
+    "sourceUrl": "https://reneweconomy.com.au/energy-ministers-back-rollout-of-plug-in-solar-and-batteries-in-australia-as-soon-as-possible",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|435abced5dee814286aedd720bc8a088",
+    "collectedAt": "2026-12-13T15:22:13.768Z",
+    "notionPageId": "435abced5dee814286aedd720bc8a088",
+    "fingerprint": "notion|292690dd0668654c52b2"
+  },
+  {
+    "date": "2026-12-10",
+    "country": "多国/区域,德国",
+    "geo": "全球",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "海上风电",
+      "宏观与国际局势"
+    ],
+    "tags": [
+      "海上风电",
+      "宏观与国际局势"
+    ],
+    "company": "多国/区域,德国政策机构",
+    "title": "北海八国与欧委会就海上风电跨境成本分摊达成部长级共识",
+    "summary": "2026年12月10日，在德国与欧盟委员会共同主持的北海能源合作(NSEC)部长级会议上，丹麦、德国、荷兰、比利时、法国、卢森堡、爱尔兰、挪威等国能源部长通过了关于跨境海上风电项目成本分摊原则的部长级结论文件，英国受邀列席讨论。欧洲投资银行(EIB)、欧洲风能协会(WindEurope)及海上输电运营商合作组织(OTC)参与了最后环节。各方就联合电网规划、跨境海缆安全保障，以及协调各国海上风电招标节奏(避免同时投运冲击供应链)达成一致，提出通过错开各国招标时间表，实现更稳定、持续的项目储备。该成本分摊原则为自愿性、非约束性安排，可按各国监管与市场框架灵活适用。 解读：北海国家已就跨境海上风电项目成本分摊的自愿原则达成一致，这是加强区域海上风电开发合作、协调基础设施规划的一项举措。",
+    "sourceName": "offshorewind.biz",
+    "sourceUrl": "https://www.offshorewind.biz/2026/12/11/north-sea-countries-shake-hands-on-offshore-wind-cost-sharing",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|435abced5dee81fd8f84d566a993d71a",
+    "collectedAt": "2026-12-13T15:22:13.768Z",
+    "notionPageId": "435abced5dee81fd8f84d566a993d71a",
+    "fingerprint": "notion|91d601ca5ec1b274e6e6"
   },
   {
     "date": "2026-12-09",
@@ -199,6 +304,59 @@
     "collectedAt": "2026-12-09T14:05:05.527Z",
     "notionPageId": "430abced5dee8193b94bc3aa9783540b",
     "fingerprint": "notion|2f57ba91af61a468b008"
+  },
+  {
+    "date": "2026-12-08",
+    "country": "美国",
+    "geo": "美洲",
+    "category": "市场信息",
+    "eventType": "融资",
+    "businessTags": [
+      "储能",
+      "融资"
+    ],
+    "tags": [
+      "储能",
+      "金融"
+    ],
+    "company": "美国项目主体",
+    "title": "新墨西哥州奥特罗县批准最高4.68亿美元债券支持NextEra两个储能项目",
+    "summary": "美国新墨西哥州奥特罗县（Otero County）委员会于2026年12月8日批准发行最高4.68亿美元（人民币约31亿元）的工业收益债券，用于支持NextEra Energy在阿拉莫戈多（Alamogordo）以南约444英亩私有土地上开发的两个独立储能项目。其中Four Suns储能项目，容量300MW，约3.73亿美元（人民币约25亿元）债券；Cinco储能项目，容量70MW，最高9500万美元（人民币约6亿元）债券。两项目将接入El Paso Electric现有的Escondido 115kV变电站，预计2027年完成债券发行。该债券不属于县政府债务，由开发商NextEra偿还，县政府获全额赔偿保障；项目将采取为期30年的支付代替税（PILOT），县政府与当地学校分别获得约2/3与1/3的税收返还，项目预计每年贡献约206万美元（人民币1376万元）PILOT税款。 解读：新墨西哥州持续通过PILOT税收优惠及产业收入债券吸引大型储能开发，体现美国西南部电网灵活性资产建设的政策支持力度加大。",
+    "sourceName": "energy-storage.news",
+    "sourceUrl": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|434abced5dee811e99eafb063c25035c",
+    "collectedAt": "2026-12-13T15:22:13.768Z",
+    "notionPageId": "434abced5dee811e99eafb063c25035c",
+    "fingerprint": "notion|deced36c4d0a69bf42a1"
+  },
+  {
+    "date": "2026-12-08",
+    "country": "乌克兰",
+    "geo": "全球",
+    "category": "市场信息",
+    "eventType": "投资",
+    "businessTags": [
+      "分布式",
+      "储能"
+    ],
+    "tags": [
+      "工商业光伏",
+      "分布式光伏",
+      "储能"
+    ],
+    "company": "乌克兰项目主体",
+    "title": "Octopus Energy与DTEK获欧委会批准成立乌克兰分布式光储合资公司RISE",
+    "summary": "欧盟委员会于2026年12月8日批准英国Octopus Energy与乌克兰DTEK成立合资公司RISE（Resilient Independent Solar Energy）。RISE拟在乌克兰提供屋顶光伏及储能系统，计划三年内完成约100个分布式项目，投资规模约1亿欧元（人民币约7.8亿元）。项目安装将由DTEK旗下D.Solutions在YASNO零售品牌下执行，并接入Octopus旗下Kraken人工智能能源优化平台，实现峰谷调节及余电上网交易。Octopus测算乌克兰工商业分布式市场年潜力约300MW、价值约2亿欧元（人民币约15.6亿元）；DTEK首席执行官表示乌克兰约70%火电装机自2022年以来已被损毁或被占领。 解读：乌克兰工商业分布式光储市场因战争导致的电网脆弱性正吸引国际资本和技术平台加速布局。尤其在战后重建及能源安全需求驱动下，乌克兰及东欧邻国的分布式市场增速值得持续跟踪。但乌克兰地缘政治及安全风险仍是项目执行的核心变量。",
+    "sourceName": "pv-tech.org",
+    "sourceUrl": "https://www.pv-tech.org/octopus-energy-detek-ec-approval-solar-storage-jv-ukraine",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|434abced5dee813681eac54d877d2da2",
+    "collectedAt": "2026-12-13T15:22:13.768Z",
+    "notionPageId": "434abced5dee813681eac54d877d2da2",
+    "fingerprint": "notion|3ba6493e65f5ac7f2df1"
   },
   {
     "date": "2026-12-07",
