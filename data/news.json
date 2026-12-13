@@ -126,6 +126,56 @@
     "fingerprint": "notion|2cb90b65584775be1ff8"
   },
   {
+    "date": "2026-12-09",
+    "country": "韩国",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": [
+      "集中式光伏",
+      "价格行情"
+    ],
+    "company": "韩国政策机构",
+    "title": "韩国启动RPS体制下最后一轮太阳能固定价格招标，不设容量上限",
+    "summary": "韩国政府宣布启动2026年第二轮太阳能固定价格合同竞争性招标，这是现行可再生能源配额制（RPS）体系下最后一次太阳能固定价格招标。本轮不设招标容量上限，中标容量将按1.1:1的竞争比率确定；最高限价为146.915韩元/千瓦时（人民币0.74元/千瓦时），较2026年上半年第一轮的147.686韩元/千瓦时（人民币0.74元/千瓦时）小幅下降，较去年同期155.742韩元/千瓦时（人民币0.78元/千瓦时）低约5.7%，既有设施价格按投运年份分段，区间为146.915至172.197韩元/千瓦时（人民币0.74-0.84元/千瓦时），低碳组件按碳核查等级可额外获得补贴：一级每千瓦时16韩元（人民币0.081元/千瓦时），二级7韩元（人民币0.035元/千瓦时），合同期限为20年 。 解读：韩国光伏支持政策正从RPS和REC模式转向长期固定价格合同。现行竞标对低碳组件设有分级加成，组件企业应关注这一机制在新制度中的延续情况，并及早准备碳足迹核查。",
+    "sourceName": "en.sedaily.com",
+    "sourceUrl": "https://en.sedaily.com/economy/2026/12/09/korea-scraps-volume-cap-for-final-solar-fixed-price-auction",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|433abced5dee816b9e1ac2fa5af3b8cc",
+    "collectedAt": "2026-12-13T00:48:05.557Z",
+    "notionPageId": "433abced5dee816b9e1ac2fa5af3b8cc",
+    "fingerprint": "notion|c448c0266c63230f75b1"
+  },
+  {
+    "date": "2026-12-09",
+    "country": "印尼",
+    "geo": "亚洲",
+    "category": "同行动态",
+    "eventType": "产品",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "电池",
+      "储能"
+    ],
+    "company": "宁德时代",
+    "title": "宁德时代印尼6.9GWh电池工厂投产，为印尼电池一体化项目一期",
+    "summary": "宁德时代（CATL）印尼子公司PT Contemporary Amperex Technology Indonesia Battery（CATIB）位于西爪哇省Karawang（雅加达以东约32英里）的电池工厂于2026年12月9日举行投产仪式，印尼总统Subianto出席。该工厂于2025年6月启动建设，首期年产能为6.9GWh电芯，宁德时代印尼电池一体化项目将覆盖采矿、材料生产、电芯制造及回收，总投资约60亿美元（人民币约400亿元），产品面向电动汽车及储能（BESS）市场。项目合作方包括宁波邦普循环科技（CBL）、印尼国家矿业公司Aneka Tambang（Antam）及由四家印尼国企共同持股的印尼电池公司（IBC）。 解读：宁德时代在印尼建成电芯产能将强化其在东南亚储能及动力电池供应链的本地化布局，电芯本地供应的成熟将压低区域储能系统成本、加剧东南亚光储一体化项目中的竞争。企业在东盟推进光伏+储能系统销售时，需关注本地化电芯供应链带来的成本结构变化及潜在合作或竞争关系。",
+    "sourceName": "energy-storage.news",
+    "sourceUrl": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|434abced5dee81b69d82c70621b3a4eb",
+    "collectedAt": "2026-12-13T00:48:05.557Z",
+    "notionPageId": "434abced5dee81b69d82c70621b3a4eb",
+    "fingerprint": "notion|a6db5651fc44ae234572"
+  },
+  {
     "date": "2026-12-08",
     "country": "中国",
     "geo": "中国",
