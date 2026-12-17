@@ -915,7 +915,7 @@ window.DAILY_NEWS_DATA=[
     "id": "notion|423abced5dee819d892ceafbaddff671",
     "collectedAt": "2026-11-26T10:19:30.887Z",
     "notionPageId": "423abced5dee819d892ceafbaddff671",
-    "fingerprint": "notion|1c3015c4d278241bf6d9"
+    "fingerprint": "notion|13c42ad785c53431184e"
   },
   {
     "date": "2026-11-24",
