@@ -1,5 +1,50 @@
 window.DAILY_NEWS_DATA=[
   {
+    "date": "2026-12-16",
+    "country": "河北",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "投运",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": "集中式 集中式 风电 河北",
+    "company": "河北项目主体",
+    "title": "张家口公示拟纳入省年度开发建设方案的5个风电项目，合计1.081GW",
+    "summary": "12月15日，张家口市能源局公示拟申报纳入省年度开发建设方案的5个风电项目，合计108.1万千瓦（1.081GW）。沽源县500MW（2个），康保县581MW（3个）。公示期为12月15日至12月19日。 解读：康保3个项目581MW投资主体均为华润（54%）；沽源2个项目分别为张家口高速400MW（37%）；中广核100MW（9%）。地方国企依托本地资源配置的优势仍然明显。沽源、康保位于坝上地区，风资源条件好，是冀北风电的核心区。后续可关注这批项目的配储要求、送出条件和并网时序。",
+    "sourceName": "rsj.zjk.gov.cn",
+    "sourceUrl": "https://rsj.zjk.gov.cn/xxgk/content.thtml?contentId=259034",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|43aabced5dee8117aa66c14a1478af93",
+    "collectedAt": "2026-12-18T15:32:22.754Z",
+    "notionPageId": "43aabced5dee8117aa66c14a1478af93",
+    "fingerprint": "notion|e99e1fa768657eab1f2b"
+  },
+  {
+    "date": "2026-12-16",
+    "country": "江苏",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "合作",
+    "businessTags": [
+      "电力交易",
+      "零碳园区"
+    ],
+    "tags": "电力交易 零碳园区 虚拟电厂 零碳园区 江苏 浙江 安徽 上海",
+    "company": "天合",
+    "title": "天合富家与南网能源拟在四地推进虚拟电厂和零碳园区合作",
+    "summary": "12月9日，天合富家与南网能源上海公司签署战略合作协议。双方计划在江苏、浙江、安徽、上海等地合作，范围涵盖虚拟电厂、源网荷储、零碳园区、智慧能源平台、多能互补、节能改造、能源托管及微电网等项目的投资、建设及运营。 解读：分布式单靠机制电价收益被压缩时，分布式用户和资产叠加电力交易与运营能力，将分布式收入从卖电、卖设备延伸到聚合收益。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA3MzI1NTYzMA%3D%3D&mid=2652071897&idx=1&sn=f42727f9d1a31798a889275f390f2c64",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|43aabced5dee81ef8a50ebc67a5ba15f",
+    "collectedAt": "2026-12-18T15:32:22.754Z",
+    "notionPageId": "43aabced5dee81ef8a50ebc67a5ba15f",
+    "fingerprint": "notion|e119a4909fc5e97b8054"
+  },
+  {
     "date": "2026-12-11",
     "country": "乌拉圭",
     "geo": "全球",
