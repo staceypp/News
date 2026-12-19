@@ -1,5 +1,27 @@
 window.DAILY_NEWS_DATA=[
   {
+    "date": "2026-12-18",
+    "country": "印尼",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "PPA",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": "储能 风电 储能 招投标",
+    "company": "PLN",
+    "title": "印尼国家电力公司PLN计划2027年1月推出GIGA ONE一期1.275GW风电招标",
+    "summary": "印尼国家电力公司PT PLN计划于2027年1月启动\"GIGA ONE – Bayu Nusantara I\"风电招标，总规模1275MW（14个项目），通过单一采购方式招标；其中爪哇岛约1130MW（占比89%，优先接入爪哇-马都拉-巴厘（Jamali）电网，涵盖8个省份。项目类型包括独立风电场（PLTB）及风电配储能（BESS）组合项目，通过PLN合格供应商名录（DPT）筛选。参照总统第112/2022号条例及能源与矿产资源部第5/2025号条例，中标的独立发电商须与PLN签订双边购电协议，电价在第10年后阶梯式下降。 解读：这是印尼 2025–2034 年电力供应业务计划(RUPTL)中 7.2 GW 风电开发计划的第一阶段，也是印尼迄今规模最大的风电集中招标之一。显示PLN从光伏延伸至风电+储能资产，为具备本地化能力和系统集成经验的企业创造规模化参与机会。开发商需仔细测算项目成本、融资和长期收入。",
+    "sourceName": "solarquarter.com",
+    "sourceUrl": "https://solarquarter.com/2026/12/18/indonesias-pln-to-launch-1275-mw-gigawatt-scale-wind-energy-tender-in-january-2027",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|43babced5dee8118b73fed012e8967e2",
+    "collectedAt": "2026-12-19T14:50:18.265Z",
+    "notionPageId": "43babced5dee8118b73fed012e8967e2",
+    "fingerprint": "notion|1c1d04adade35213e848"
+  },
+  {
     "date": "2026-12-16",
     "country": "河北",
     "geo": "中国",
