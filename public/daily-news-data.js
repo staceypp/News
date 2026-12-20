@@ -22,6 +22,97 @@ window.DAILY_NEWS_DATA=[
     "fingerprint": "notion|1c1d04adade35213e848"
   },
   {
+    "date": "2026-12-18",
+    "country": "印度",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "户用光伏",
+      "分布式"
+    ],
+    "tags": "户用光伏 分布式 户用光伏 分布式光伏",
+    "company": "印度政策机构",
+    "title": "印度新能源部暂停PM Surya Ghar屋顶光伏新申请，户用1000万户目标已满额",
+    "summary": "印度新能源和可再生能源部（MNRE）已停止受理\"PM Surya Ghar: Muft Bijli Yojana\"屋顶太阳能计划的新申请，因为有效申请和已批准的配额已达到 1 亿户的目标。其中面向公共事业主导聚合的ULA模式已批准约280万户，主要面向经济弱势群体和低用电付费用户；面向居民直接申请的非ULA模式活跃申请已达约720万户。 解读：印度户用屋顶光伏补贴计划于 2024 年 2 月启动，早于目标日期 2027 年 3 月 31 日前触及配额上限，显示印尼户用分布式光伏需求持续旺盛。MNRE也会清理占用名额的“停滞申请”，为仍有意愿的家庭腾出空间。",
+    "sourceName": "solarquarter.com",
+    "sourceUrl": "https://solarquarter.com/2026/12/18/mnre-pauses-new-pm-surya-ghar-applications-as-1-crore-household-target-reached",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|43cabced5dee81199e18d81ea6293466",
+    "collectedAt": "2026-12-20T15:00:09.192Z",
+    "notionPageId": "43cabced5dee81199e18d81ea6293466",
+    "fingerprint": "notion|b0191508a100e493b8a3"
+  },
+  {
+    "date": "2026-12-18",
+    "country": "马来西亚",
+    "geo": "亚洲",
+    "category": "市场信息",
+    "eventType": "融资",
+    "businessTags": [
+      "融资"
+    ],
+    "tags": "融资 金融 基金",
+    "company": "马来西亚项目主体",
+    "title": "机构预测马来西亚可再生能源扩张推动2026年能源相关债券发行至178亿林吉特创近年新高",
+    "summary": "MARC Ratings经济学家Revina Sidhu在MARC 2026年马来西亚债券与伊斯兰债券会议上披露，截至2026年12月，马来西亚能源相关债券（含伊斯兰债券）发行总额已达178亿林吉特（人民币约285亿元），超过2025年全年136亿林吉特（人民币约218亿元），为2021年以来最高水平。企业可再生能源供电计划（CRESS）目前在建及规划项目规模约3GW。MARC估算，到2050年马来西亚能源转型需要1.2万亿至1.3万亿林吉特（人民币1.9-2.1万亿元）投资；每投入10亿林吉特（人民币约16亿元）的数据中心建设可带来约4.55亿林吉特（人民币约7亿元）国内经济产值。 解读：马来西亚可再生能源项目扩张叠加数据中心投资热潮，正快速打开绿色债券与伊斯兰债券融资渠道，为当地新能源项目提供更充裕的资金来源。对设备销售商来说是利好信号。",
+    "sourceName": "solarquarter.com",
+    "sourceUrl": "https://solarquarter.com/2026/12/18/malaysias-renewable-energy-expansion-to-drive-bond-and-sukuk-issuance",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|43cabced5dee8119ababe2f8245e0be2",
+    "collectedAt": "2026-12-20T15:00:09.192Z",
+    "notionPageId": "43cabced5dee8119ababe2f8245e0be2",
+    "fingerprint": "notion|7d952de6bd3aa34c3cd1"
+  },
+  {
+    "date": "2026-12-18",
+    "country": "阿曼",
+    "geo": "全球",
+    "category": "同行动态",
+    "eventType": "PPA",
+    "businessTags": [
+      "集中式",
+      "融资"
+    ],
+    "tags": "集中式 融资 集中式光伏 资产交易",
+    "company": "阿曼相关企业",
+    "title": "Positive Zero从丸红手中收购阿曼125MWp光伏电站多数股权",
+    "summary": "Positive Zero从日本丸红株式会社（Marubeni Corporation）手中收购阿曼Amin Renewable Energy Company SAOC（AREC）多数股权。AREC运营一座位于阿曼Nimr附近，距离萨拉拉（Salalah）东北约300公里的125MWp太阳能电站。电站年发电量约 340 GWh，根据长期购电协议（PPA）向阿曼石油开发公司(PDO)供电。 解读：阿曼作为中东可再生能源资产交易活跃市场之一，此次交易反映出日系贸易商正对其海外光伏存量资产组合进行阶段性退出，为平台型投资者腾出空间。这也是 Positive Zero 迄今最大的单笔太阳能资产投资，扩大了其在海湾地区的资产组合。",
+    "sourceName": "solarquarter.com",
+    "sourceUrl": "https://solarquarter.com/2026/12/18/positive-zero-acquires-majority-stake-in-125-mwp-operational-solar-plant-in-oman",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|43cabced5dee811b8657cf6a91cf94fb",
+    "collectedAt": "2026-12-20T15:00:09.192Z",
+    "notionPageId": "43cabced5dee811b8657cf6a91cf94fb",
+    "fingerprint": "notion|a485913824277fa3a560"
+  },
+  {
+    "date": "2026-12-18",
+    "country": "多国/区域",
+    "geo": "全球",
+    "category": "市场信息",
+    "eventType": "融资",
+    "businessTags": [
+      "分布式",
+      "融资"
+    ],
+    "tags": "分布式 融资 工商业光伏 金融",
+    "company": "多国/区域项目主体",
+    "title": "Oikocredit向GRIPS Energy提供350万美元融资以支持非洲工商业光伏储能扩张",
+    "summary": "Oikocredit与GRIPS Energy签署350万美元（约合人民币2550万元）债务融资协议（debt financing agreement），用于支持其在撒哈拉以南非洲（塞内加尔、博茨瓦纳、赞比亚和乌干达）的工商业（C&I）光伏与储能项目开发。本轮资金计划在未来12个月内支持约10MW、20个工商业项目的部署。 解读：非洲工商业光伏因电网不稳定和柴油发电成本高企持续获得国际影响力资本青睐，单体规模小（约0.5MW/项目）、多国分散布局是该细分市场的典型特征。分散的国别布局对设备商来说，也要求更灵活的区域销售与物流支撑能力。",
+    "sourceName": "solarquarter.com",
+    "sourceUrl": "https://solarquarter.com/2026/12/18/oikocredit-invests-usd-3-5-million-in-grips-energy-to-expand-ci-solar-projects-across-africa",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·海外",
+    "id": "notion|43cabced5dee819a923fe2e0940cf325",
+    "collectedAt": "2026-12-20T15:00:09.192Z",
+    "notionPageId": "43cabced5dee819a923fe2e0940cf325",
+    "fingerprint": "notion|5b447d4d7e6cbda0b5aa"
+  },
+  {
     "date": "2026-12-16",
     "country": "河北",
     "geo": "中国",
