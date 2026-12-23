@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-21",
+    "country": "中国",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "AIDC"
+    ],
+    "tags": [
+      "AIDC",
+      "全国"
+    ],
+    "company": "中国政策机构",
+    "title": "工信部发布国家级零碳工厂、零碳算力设施建设名单（第一批）公示",
+    "summary": "工信部节能与综合利用司根据《工业和信息化部办公厅关于组织开展国家级零碳工厂建设工作的通知》（工信厅节函〔2026〕334号），经企业申报、省级推荐、专家评审，形成国家级零碳工厂、零碳算力设施建设名单（第一批），于2026年12月21日至27日公示。 解读：标志着AIDC/数据中心的绿色化建设正式纳入国家级示范体系，为算电协同、AIDC项目争取政策支持和品牌背书提供了新通道。特变、远景、明阳、正泰、中环、双良节能等入选国家级零碳工厂；三大运营商、润泽美利云入选国家算力设施。",
+    "sourceName": "miit.gov.cn",
+    "sourceUrl": "https://www.miit.gov.cn/jgsj/jns/gzdt/art/2026/art_77a559acebab46a9bb18ca8735b8fe27.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|43eabced5dee810e94b1d56a32a2ad17",
+    "collectedAt": "2026-12-23T16:13:15.310Z",
+    "notionPageId": "43eabced5dee810e94b1d56a32a2ad17",
+    "fingerprint": "notion|e2621f2a915c60427fa1"
+  },
+  {
     "date": "2026-12-18",
     "country": "印尼",
     "geo": "亚洲",
