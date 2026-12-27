@@ -25,6 +25,32 @@
     "fingerprint": "notion|db2096c97e4fbb941e83"
   },
   {
+    "date": "2026-12-24",
+    "country": "陕西",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "中标",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "储能",
+      "陕西",
+      "广西"
+    ],
+    "company": "宁德时代",
+    "title": "华润电力两项200MWh储能采购公示中标候选，宁德时代、中车株洲所预中标",
+    "summary": "华润电力陕西铜川、广西防城港两个100MW/200MWh储能项目相继发布中标候选人公示。铜川项目候选人报价0.525-0.545元/Wh；防城港项目宁德时代、中车株洲所分别以0.591元/Wh的折合单价成为第一、第二中标候选人。 解读：两个项目折合单价均低于0.6元/Wh，反映大型电力央企集采对价格的持续压制。宁德时代、中车株洲继续巩固集中式储能系统头部地位，对光伏电站配套储能的采购方而言，当前价格区间可作为同类招标的参考基准。",
+    "sourceName": "finance.sina.com.cn",
+    "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkfevft6350478.shtml",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|442abced5dee81fea8bac49d72934ea5",
+    "collectedAt": "2026-12-27T15:49:29.509Z",
+    "notionPageId": "442abced5dee81fea8bac49d72934ea5",
+    "fingerprint": "notion|368197f678afd3ba2f9c"
+  },
+  {
     "date": "2026-12-23",
     "country": "广东",
     "geo": "中国",
@@ -48,6 +74,56 @@
     "collectedAt": "2026-12-26T15:28:06.216Z",
     "notionPageId": "440abced5dee81d79812ef928b555435",
     "fingerprint": "notion|94fce42631cca4ac3ccf"
+  },
+  {
+    "date": "2026-12-23",
+    "country": "四川",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "储能"
+    ],
+    "tags": [
+      "储能",
+      "四川"
+    ],
+    "company": "通威",
+    "title": "四川省能源局公示2026年拟纳入电网侧独立新型储能项目清单，5GW/12.6GWh项目入选",
+    "summary": "四川省能源局根据《关于进一步加强电网侧独立新型储能清单管理的通知》（发改办能源〔2026〕623号）及《四川省新型储能项目建设三年行动方案（2026-2028年）》，在市（州）能源主管部门推荐基础上组织专家评审，拟将49个项目（5GW/12.6GWh）纳入四川省电网侧独立新型储能省级项目清单，公示期为2026年12月23日至12月27日。 解读：这是四川省在国家强化电网侧独立储能清单管理要求下的年度常规清单更新，入选清单是项目后续纳入规划、办理核准（备案）和接入电网的前提条件。其中四川能源602.5MW/1210MWh，成都交投200MW/600MWh，中电建200MW/400MWh，协鑫500MW/1000MWh，通威200MW/800MWh。",
+    "sourceName": "fgw.sc.gov.cn",
+    "sourceUrl": "https://fgw.sc.gov.cn/sfgw/tzgg/2026/12/23/fdb91dc1e24b4e88a2ad6284391bb93f.shtml",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|441abced5dee8198ab28edbfd9491711",
+    "collectedAt": "2026-12-27T15:49:29.509Z",
+    "notionPageId": "441abced5dee8198ab28edbfd9491711",
+    "fingerprint": "notion|7b2e34401b6c13e77724"
+  },
+  {
+    "date": "2026-12-23",
+    "country": "云南",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "产能",
+    "businessTags": [
+      "产能"
+    ],
+    "tags": [
+      "产能",
+      "云南"
+    ],
+    "company": "晶澳科技",
+    "title": "曲靖市地方领导会见晶澳科技董事长靳保芳一行",
+    "summary": "12月22日，曲靖市委书记袁方、市长毛晓会见晶澳科技董事长靳保芳一行。袁方书记表示曲靖产业发展有基础有优势有条件，希望双方深化务实合作、推进更多优质项目落地见效，曲靖将全力做好服务保障；靳保芳董事长表示将发挥自身优势、加快推进企业技改、持续深耕曲靖，更好助力曲靖高质量发展。 解读：晶澳在曲靖已有光伏制造基地布局，地方表态“抓存量提质量”与“技改”相呼应，反映光伏制造端在产能调整背景下以存量提质为主基调。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA5NTg3MzUwNA%3D%3D&mid=2651934253&idx=1&sn=cccec28e571130af7c81d026eeaf60ea",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|443abced5dee81f7a937fbae6d862774",
+    "collectedAt": "2026-12-27T15:49:29.509Z",
+    "notionPageId": "443abced5dee81f7a937fbae6d862774",
+    "fingerprint": "notion|b20a53da5392fee97bc9"
   },
   {
     "date": "2026-12-21",
