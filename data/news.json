@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-25",
+    "country": "上海",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "产品",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": [
+      "集中式",
+      "上海"
+    ],
+    "company": "上海项目主体",
+    "title": "上海电气与华建集团携手打造标志性绿色工程",
+    "summary": "12月24日，上海电气集团党委书记、董事长吴磊与华建集团党委副书记、总裁沈立东举行会谈，围绕深化全方位务实合作、发挥上海国资国企协同优势交流。双方依托上海国资平台，已在绿色项目、建筑能源、产业载体建设等领域落地多项成果，拟在设计与装备产品协同、EPC工程联动、关键技术联合攻关、数字化转型共建、国际市场协同开拓等方面拓宽合作，并在科研标准共建、示范场景打造、海外项目联合投标、人才交流等方面推进落地。 解读：属于沪上国资国企间的战略协同会谈，信号意义大于实质落地。上海电气在能源装备与EPC、华建集团在建筑设计端具备互补性，双方联动指向产品、EPC及海外联动。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5NDI1Mjg0Mg%3D%3D&mid=2650683894&idx=1&sn=9f26f0057e4e577e8fde6b46fd2d9961",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|443abced5dee81089a42f836cc1518f0",
+    "collectedAt": "2026-12-28T09:12:12.418Z",
+    "notionPageId": "443abced5dee81089a42f836cc1518f0",
+    "fingerprint": "notion|2020bfd96f546da467dd"
+  },
+  {
     "date": "2026-12-24",
     "country": "江苏",
     "geo": "中国",
@@ -49,6 +74,31 @@
     "collectedAt": "2026-12-27T15:49:29.509Z",
     "notionPageId": "442abced5dee81fea8bac49d72934ea5",
     "fingerprint": "notion|368197f678afd3ba2f9c"
+  },
+  {
+    "date": "2026-12-24",
+    "country": "福建",
+    "geo": "中国",
+    "category": "同行动态",
+    "eventType": "投运",
+    "businessTags": [
+      "集中式"
+    ],
+    "tags": [
+      "集中式",
+      "福建"
+    ],
+    "company": "晶科",
+    "title": "福建省重点绿色能源项目！晶科科技涵江兴化湾300MW渔光互补项目实现并网",
+    "summary": "晶科科技投资建设的莆田涵江兴化湾300MW渔光互补光伏电站顺利并网。该项目为福建省重点绿色能源项目，占地4112亩，规划总装机375MWp，全容量投运后年均发电量将达4.8亿kWh。板下海域开展蛏、蟹等生态养殖，打造“光伏发电、生态养殖、绿电消纳”一体化示范基地。项目选址紧贴涵江制造业负荷密集区，践行“以消纳定开发、以运营保收益”。 解读：该大型渔光互补项目并网，反映“板上发电+板下养殖”一地两用模式在东部负荷密集区的落地，项目就近消纳优势突出。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzA4ODQ5NTk2Ng%3D%3D&mid=2651446605&idx=1&sn=cc7ae97385241177b7c395e9c07f3024",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|443abced5dee811bb99af0de0833d138",
+    "collectedAt": "2026-12-28T09:12:12.418Z",
+    "notionPageId": "443abced5dee811bb99af0de0833d138",
+    "fingerprint": "notion|d60a11c1969684ae1317"
   },
   {
     "date": "2026-12-23",
@@ -199,6 +249,33 @@
     "collectedAt": "2026-12-26T15:28:06.216Z",
     "notionPageId": "43fabced5dee8136a864c6092c3fa2b6",
     "fingerprint": "notion|1cd97d02f32f1b91684d"
+  },
+  {
+    "date": "2026-12-20",
+    "country": "湖北",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "电力交易",
+      "湖北",
+      "江西",
+      "重庆"
+    ],
+    "company": "国家能源局",
+    "title": "华中能监局发布湖北江西重庆电力备用辅助服务交易实施细则",
+    "summary": "12月17日，国家能源局华中监管局印发《湖北、江西、重庆电力备用辅助服务交易实施细则》（华中监能市场规〔2026〕118号），推动三省（市）备用辅助服务由“补偿管理”转入“市场交易”。以负荷备用为交易标的，采用“集中竞价、日前申报出清、实时按需调用”方式组织，以全网备用采购总成本最小为目标、按边际出清价格统一结算。新型储能、独立参与市场的负荷侧可调节资源、通过聚合方式代理相关资源参与市场的虚拟电厂（负荷聚合商）等，船舶充换电站可以虚拟电厂或电化学储能方式参与备用辅助服务交易。经营主体应取得电力业务许可证（符合豁免政策除外），签订并网调度协议，接入调度自动化系统，备用资源应满足在15 分钟内调用且持续时长不低于 2 小时。 解读：这是国内首次以政策文件形式明确船舶充换电站可直接或间接参与电力备用交易，体现辅助服务市场品种持续扩容。未来可通过配置储能或聚合虚拟电厂参与备用服务获得额外收益渠道。",
+    "sourceName": "hzj.nea.gov.cn",
+    "sourceUrl": "https://hzj.nea.gov.cn/xxgk/zcfg/202612/t20261211_314205.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|43dabced5dee81b49c6ed612d29ad0df",
+    "collectedAt": "2026-12-28T09:12:12.418Z",
+    "notionPageId": "43dabced5dee81b49c6ed612d29ad0df",
+    "fingerprint": "notion|e5ca7bf47fec70a52a4e"
   },
   {
     "date": "2026-12-18",
