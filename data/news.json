@@ -1,5 +1,56 @@
 [
   {
+    "date": "2026-12-31",
+    "country": "贵州",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "电力交易"
+    ],
+    "tags": [
+      "机制电价",
+      "贵州"
+    ],
+    "company": "贵州政策机构",
+    "title": "贵州2027光伏机制电价竞价结果：0.337元/度、单体90%",
+    "summary": "12月30日，贵州电力交易中心公示2027年贵州省增量光伏项目机制电价竞价结果。项目竞价规模25.4亿千瓦时，472家主体（7427个项目）参与申报，申报规模31.74亿千瓦时；按125%申报充足率检测，438家（7378个光伏项目）入选，全额出清25.4亿千瓦时，出清价格0.337元/千瓦时，执行期限12年，单个项目申报机制电量比例平均89.89%（单体申报上限90%）。 解读：贵州2027年光伏机制电价仅小幅回落2.3%、贴近0.345元/度上限，机制电量使用比例66.8%（38亿千瓦时上限）。申报竞争强度不高，价格韧性明显优于部分低价出清省份；叠加12年执行期限与90%单体比例上限，入选项目的机制电量收益确定性较高。",
+    "sourceName": "mp.weixin.qq.com",
+    "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzAxNjU2NjAyNA%3D%3D&mid=2653525289&idx=1&sn=23824e3b68b304fb2a41d772b379b48e",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|903abced5dee82c4bb6701cbd2f7f7ca",
+    "collectedAt": "2026-12-31T16:56:13.137Z",
+    "notionPageId": "903abced5dee82c4bb6701cbd2f7f7ca",
+    "fingerprint": "notion|bd1526da6cd609ee8811"
+  },
+  {
+    "date": "2026-12-30",
+    "country": "江苏",
+    "geo": "中国",
+    "category": "市场信息",
+    "eventType": "政策",
+    "businessTags": [
+      "分布式"
+    ],
+    "tags": [
+      "风电",
+      "分布式",
+      "江苏"
+    ],
+    "company": "江苏政策机构",
+    "title": "江苏“十五五”新能源规划：风电、光伏新增83GW",
+    "summary": "12月28日，江苏省政府办公厅印发《美丽江苏建设“十五五”规划》（苏政办发〔2026〕57号）公报版。通知明确，到2030年非化石能源消费占能源消费总量≥26.2%、风电与光伏装机达1.98亿千瓦(198GW)、核电装机达900万千瓦(9GW)。规划同时要求高耗能企业绿色电力消费占比达30%以上，新建公共机构建筑可用屋顶光伏应装尽装、既有建筑节能改造不低于3000万平方米。 解读：据江苏省发改委披露，截至2025年底江苏风电装机25GW、光伏约90GW，据此推算“十五五”期间风光新增装机约83GW。分布式光伏贡献约56GW，占比约三分之二，集中式与海上风电为补充，增量结构与前述分布式实施方案完全衔接。",
+    "sourceName": "jiangsu.gov.cn",
+    "sourceUrl": "https://www.jiangsu.gov.cn/art/2026/12/28/art_64797_11880479.html",
+    "sourceType": "notion-approved",
+    "sourceSheet": "Notion·国内",
+    "id": "notion|41aabced5dee8304adf4811ee39ee5eb",
+    "collectedAt": "2026-12-31T16:56:13.137Z",
+    "notionPageId": "41aabced5dee8304adf4811ee39ee5eb",
+    "fingerprint": "notion|65a66d103e486fae3c5e"
+  },
+  {
     "date": "2026-12-30",
     "country": "广西",
     "geo": "中国",
